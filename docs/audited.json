@@ -1,5 +1,116 @@
 [
  {
+  "title": "PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI",
+  "url": "https://arxiv.org/abs/2612.05593",
+  "authors": "Max de Leeuw, Cristoffer Leite, Indika Kumara",
+  "venue": "arXiv 2612.05593",
+  "year": "2026",
+  "layer": "Agentic",
+  "subcat": "Tool Use and Skill",
+  "arxiv_id": "2612.05593",
+  "abstract": "Agentic Artificial Intelligence (AI) has shifted from text generators to autonomous systems that can run unsupervised; calling external tools to retrieve information and executing tasks to achieve user-defined goals. While bringing unprecedented automation, they also introduce new security risks. Current defence approaches are insufficient against tool poisoning in the agent's planning phase, which derives a tool/task execution plan: Simple filters (e.g., regular expressions) miss context, agent isolation patterns trust metadata during plan creation, and attack detection methods need access to model weights. To improve the detection of tool poisoning attacks, this work introduces the first contextual anomaly detection approach for agentic AI planning by building on the Plan-then-Execute (Plan-and-Act) pattern, which separates task planning from its step-by-step execution. We first operationalise user intent using sentence embeddings and k-NN clustering, allowing the contextualisation of user prompts and execution plans. We then evaluate multiple features to quantify tool-name semantics, tool relevance, coherence, and tool frequency in agentic planning. We create a dataset of tool plans with anomalies by building on existing benchmarks and grafting attacks based on the MITRE ATLAS framework. After testing multiple candidate detectors, our selected approach achieves 91.7% True Positive Rate (TPR) at 5.1% False Positive Rate (FPR) with robust generalisation even to new prompts. This shows its viability for detecting tool poisoning in an Agentic AI environment and introduces an architecture that can serve as a foundation for more secure agentic systems.",
+  "keywords": [
+   "tool poisoning",
+   "intent-conditioned anomaly detection",
+   "Plan-then-Execute",
+   "tool-plan validation",
+   "agentic tool security"
+  ],
+  "relevance": "Yes",
+  "why": "The paper defends autonomous tool-using agents against tool poisoning by detecting when a proposed tool-use plan deviates from the user's intent.",
+  "citation_count": 0,
+  "screened_date": "2026-12-05"
+ },
+ {
+  "title": "FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation",
+  "url": "https://arxiv.org/abs/2612.05478",
+  "authors": "Jialin Ying, Guohua Wu, Yihuan Liao",
+  "venue": "arXiv 2612.05478",
+  "year": "2026",
+  "layer": "Planning",
+  "subcat": "Multi-Agent Planning",
+  "arxiv_id": "2612.05478",
+  "abstract": "In multi-agent systems such as warehouse mobile robots, drone swarms, and autonomous vehicle fleets, agents must avoid collisions and reach their goals cooperatively using only local sensing. However, existing safe reinforcement learning methods either rely on heuristic reward shaping, expected cost constraints, or learned barrier functions whose safety is difficult to verify rigorously, or apply post-hoc projection to policy outputs, introducing gradient aliasing and entropy regularization distortion. To address these limitations, we propose Feasible-Set-Coordinate Proximal Policy Optimization (FSC-PPO). Each agent constructs its feasible velocity set online, uses a gauge map to establish a bijection between a fixed latent sampling space and the interior of the feasible velocity set, and invokes a fallback mechanism when the set is degenerate or empty. This enables the policy to sample and train directly within the feasible velocity set, so that safety is governed structurally by the set construction. Theoretical analysis establishes problem equivalence before and after the mapping, derives online-checkable safety criteria, and bounds the suboptimality gap of the restricted policy class. Experiments demonstrate that FSC-PPO achieves high safety alongside superior sample efficiency and task completion, and generalizes zero-shot to substantially larger teams.",
+  "keywords": [
+   "multi-agent collision avoidance",
+   "Optimal Reciprocal Collision Avoidance (ORCA)",
+   "safe multi-agent reinforcement learning",
+   "feasible-set policy parameterization",
+   "online safety verification"
+  ],
+  "relevance": "Yes",
+  "why": "The method addresses collision safety in decentralized robot navigation by constraining each agent’s velocity choices to an ORCA feasible set when it is nondegenerate.",
+  "citation_count": 0,
+  "screened_date": "2026-12-05"
+ },
+ {
+  "title": "Delay-Robust Tracking Control of Quadruped Robots via Adaptive Error Bounds",
+  "url": "https://arxiv.org/abs/2612.04944",
+  "authors": "Gerardo Flores",
+  "venue": "arXiv 2612.04944",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.04944",
+  "abstract": "Commercial quadruped robots such as the Unitree Go2 provide a body-velocity interface that simplifies trajectory tracking but leaves the underlying locomotion dynamics largely unknown. To address gait-induced delays, input limitations, and disturbances, we develop a barrier Lyapunov function (BLF) controller combined with an extended high-gain observer for disturbance estimation. The key idea is to adapt the tracking error bound rather than allow the barrier gain to grow excessively. We establish prescribed-bound tracking in the delay-free case and show that adapting the bound keeps the feedback gain bounded, yielding an explicit delay margin. Simulations in MuJoCo with a learned locomotion policy reveal how gait-induced delays limit the observer bandwidth, while a robot emulator reproducing the measured locomotion response and communication latency demonstrates the limitations of fixed-bound BLF control. Experiments on a Unitree Go2 PRO commanded over WebRTC demonstrate centimeter-level tracking accuracy at speeds up to 0.9 m/s. Under command pulses and physical disturbances, the proposed controller exhibits delay robustness comparable to proportional feedback while reducing tracking deviations and avoiding the oscillations observed with conventional fixed-bound BLF control.",
+  "keywords": [
+   "quadruped trajectory tracking",
+   "delay-robust control",
+   "adaptive tracking-error bounds",
+   "barrier Lyapunov functions",
+   "disturbance observers"
+  ],
+  "relevance": "Yes",
+  "why": "The controller improves quadruped safety at the control layer by limiting tracking deviations and avoiding oscillations under gait and communication delays and physical disturbances.",
+  "citation_count": null,
+  "screened_date": "2026-12-05"
+ },
+ {
+  "title": "UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains",
+  "url": "https://arxiv.org/abs/2612.04822",
+  "authors": "Jimin Song, Yongsik Jin, Sang Jun Lee",
+  "venue": "arXiv 2612.04822",
+  "year": "2026",
+  "layer": "Cognition",
+  "subcat": "World Model",
+  "arxiv_id": "2612.04822",
+  "abstract": "Legged robots require accurate perception of both their internal states and surrounding environments to traverse challenging terrains. Recent end-to-end perceptive locomotion approaches leverage world models to encode high-dimensional visual observations into compact latent representations. However, these latent representations are incorporated into the policy input without an explicit estimate of perceptual reliability, which may degrade locomotion performance under ambiguous or temporally inconsistent depth observations. In this work, we propose Uncertainty-Aware World Model-based Perception (UA-WMP), which incorporates perceptual reliability into world-model representation and temporal aggregation. A spatial depth uncertainty representation and posterior--prior latent disagreement are incorporated into the policy features, while historical recurrent states are aggregated through confidence-dependent weighting to reduce the influence of unreliable temporal information. We further use the estimated uncertainty to compute a risk score, which is incorporated into a speed-dependent penalty during policy optimization. Simulation experiments with a quadrupedal robot show improved performance across diverse terrains, with particularly large reductions in velocity tracking error on the challenging Tilt and Crawl terrains. Evaluation in simulation environments reconstructed from real-world scenes using 3D Gaussian Splatting further shows higher average locomotion performance than the state-of-the-art baseline. Further analysis of the relationships among estimated uncertainty, depth prediction error, and velocity tracking error indicates that the uncertainty estimate reflects perceptual reliability relevant to locomotion performance.",
+  "keywords": [
+   "uncertainty-aware world models",
+   "depth perception reliability",
+   "posterior–prior latent disagreement",
+   "confidence-weighted temporal aggregation",
+   "risk-aware policy optimization",
+   "quadrupedal locomotion"
+  ],
+  "relevance": "Yes",
+  "why": "The method uses world-model uncertainty to downweight unreliable depth information and penalize high-speed motion when perceptual risk is high.",
+  "citation_count": 0,
+  "screened_date": "2026-12-05"
+ },
+ {
+  "title": "World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution",
+  "url": "https://arxiv.org/abs/2612.03472",
+  "authors": "Jianjie Fang et al",
+  "venue": "arXiv 2612.03472",
+  "year": "2026",
+  "layer": "Perception",
+  "subcat": "Visual Perception",
+  "arxiv_id": "2612.03472",
+  "abstract": "Vision-language-action (VLA) and world-action model (WAM) policies can fail at familiar tasks when lighting, sensor noise, object color, or workspace texture changes. Collecting action-labeled trajectories and retraining policies across visual conditions is time-consuming. Even a policy trained on individual variations may fail on new combinations. Agent or planner wrappers still leave the shifted observation in the control loop. We introduce World-as-Prompt (WAP), which uses an in-domain reference image and a structured appearance description to specify the visual world a frozen policy expects. A world-to-world translator combines this prompt with depth estimated from the current view to render an RGB observation in the policy's training domain without new action labels or policy updates. We implement WAP with a pretrained 38B generator and evaluate it on RoboTwin2.0 Clean2Random, on held-out trajectories from LIBERO-Plus configurations used in translator training, and on a real robot folding cloth under unseen visual conditions. In closed-loop trials, WAP improves task success for every VLA and WAM tested with the translator, with gains ranging from 10.3 to 53.3 percentage points. Our error analysis identifies inaccurate depth estimates, distorted gripper-object contact geometry, and incomplete appearance translation as recurring sources of failure. The current translator adds 7-9 seconds per policy query. Because WAP operates on the RGB observations that robot policies already use, a single translator serves different VLA and WAM architectures without policy-specific fine-tuning or additional action-labeled demonstrations. Together, these experiments demonstrate the feasibility of WAP's central idea and highlight observation rewriting as a promising direction for future research on extending learned robot skills to new visual environments.",
+  "keywords": [
+   "visual distribution shift",
+   "observation rewriting",
+   "depth-conditioned image translation",
+   "frozen VLA and WAM policies",
+   "closed-loop manipulation robustness"
+  ],
+  "relevance": "Yes",
+  "why": "The paper tests a perception-layer defense against visual distribution shifts in closed-loop robot policies and identifies how rewriting observations can distort gripper–object contact geometry.",
+  "citation_count": 0,
+  "screened_date": "2026-12-05"
+ },
+ {
   "title": "Safe Multi-Robot Planning under Motion Uncertainty with a Team-wide Risk Budget",
   "url": "https://arxiv.org/abs/2612.04167",
   "authors": "David Smith Sundarsingh, Venkatraman Renganathan, Yiannis Kantaros",
@@ -4796,96 +4907,5 @@
   "why": "Proposes a CBF-guided safe RL framework for humanoid robot navigation among dynamic obstacles, a safety defense mechanism for physical robot control in embodied settings.",
   "citation_count": 0,
   "screened_date": "2026-10-06"
- },
- {
-  "title": "Defense-in-Depth at the Perception-Reasoning Interface of LLM-Centric Agentic UAV Swarms",
-  "url": "https://arxiv.org/abs/2610.03319",
-  "authors": "Mohammadhossein Homaei et al",
-  "venue": "arXiv 2610.03319",
-  "year": "2026",
-  "layer": "Perception",
-  "subcat": "Cross-Modal Perception",
-  "arxiv_id": "2610.03319",
-  "abstract": "Large Language Models (LLMs) increasingly support Uncrewed Aerial Vehicle (UAV) swarm operations such as data collection scheduling, where the model reads structured sensor reports and decides which sensors to visit. An adversary who quietly manipulates those reports can redirect the swarm without modifying the model weights or the UAV. Defenses for this interface have been proposed architecturally but rarely implemented or evaluated. We implement and evaluate defense-in-depth at the perception-reasoning interface of LLM-Centric Agentic UAV Swarms. Five layers check the provenance of a report, whether its values are physically admissible, whether they agree with what swarm geometry and service history predict, whether the resulting schedule starves any sensor, and, when these fail, hand control to a deterministic scheduler that ignores the suspect input. We test each layer against an adversary strong enough to defeat the layer before it. For each of the three input-side layers, we derive in closed form how far a report can be distorted before that layer reacts, fixing each boundary from deployment parameters before any attack data is collected; across thirty matched simulation runs, predicted and measured boundaries agree. Separating attack detection from response is a well-established principle, and we quantify the cost of neglecting this distinction at the perception-reasoning interface. When the system rejects a report, it replaces it with the most recent accepted report. This prevents the adversary from controlling the UAV schedule, but it also increases cumulative cost by 79% and 74% for the two detectors, respectively, compared with the undefended system. The safety check does not detect any attacks, but it nevertheless reduces the attack-induced cost by 37.5%.",
-  "keywords": [
-   "adversarial sensor reports",
-   "perception-reasoning interface",
-   "defense-in-depth",
-   "UAV swarm scheduling",
-   "attack detection vs response",
-   "physical admissibility checks"
-  ],
-  "relevance": "Yes",
-  "why": "Implements and evaluates multi-layer defenses against adversarial manipulation of structured sensor reports feeding LLM-driven UAV swarm scheduling, a direct attack/defense scenario at the perception-reasoning interface of embodied agents.",
-  "citation_count": null,
-  "screened_date": "2026-10-05"
- },
- {
-  "title": "Positive-Unlabeled Learning for Agent Safety False Alarm Auditing",
-  "url": "https://arxiv.org/abs/2610.02925",
-  "authors": "Xichen Yan et al",
-  "venue": "arXiv 2610.02925",
-  "year": "2026",
-  "layer": "Agentic",
-  "subcat": "Tool Use and Skill",
-  "arxiv_id": "2610.02925",
-  "abstract": "Safety monitors help safeguard language-model agents interacting with external tools and environments, but conservative monitoring can generate many false alarms, consuming extensive review resources and weakening trust in alerts. Because false and genuine alarms often remain interleaved in native monitor scores, obtaining a reliable cutoff still requires substantial manual verification. In practice, a small set of verified-safe non-alarmed trajectories may be available while alarms remain unlabeled, naturally casting false-alarm auditing as a positive-unlabeled (PU) ranking problem. The key challenge is monitor-induced selection, since observed safe references are accepted by the monitor, while the hidden safe alarms of interest are precisely those it incorrectly flags, making the observed positives poorly representative of the positives to be recovered. To address this challenge, we propose a two-stage framework in which Trust-aware PU Supervision adapts safe references toward the alarm domain and protects plausible false alarms from excessive negative pressure, while Reliability-gated Rank Distillation consolidates consistent ordering preferences from multiple PU reference models into a single student. Consensus-guided Structural Refinement then improves the student ranking using hierarchical safe-reference support, alarm relations, and predicted reference consensus. The framework requires no alarm safety labels for fitting and leaves the underlying monitor unchanged. Across mainstream safety monitors, our method achieves a macro AUPRC of $0.6444$, outperforming eight evaluated PU baselines by 5.27--16.98 absolute percentage points; compared with PULDA, the strongest evaluated PU baseline, it recovers 33.3% more false alarms at a 5% review budget.",
-  "keywords": [
-   "false alarm auditing",
-   "positive-unlabeled learning",
-   "safety monitor calibration",
-   "tool-use agents",
-   "alarm triage"
-  ],
-  "relevance": "Yes",
-  "why": "It develops a defense (PU-learning-based false alarm auditing) for safety monitors of language-model agents interacting with external tools, directly addressing trustworthy monitoring in the agentic tool-use pipeline.",
-  "citation_count": 0,
-  "screened_date": "2026-10-05"
- },
- {
-  "title": "Localized Conformal Safety Monitoring with Vision-Language Models for Autonomous Driving",
-  "url": "https://arxiv.org/abs/2610.02765",
-  "authors": "Luís Marques et al",
-  "venue": "arXiv 2610.02765",
-  "year": "2026",
-  "layer": "Planning",
-  "subcat": "Trajectory Planning",
-  "arxiv_id": "2610.02765",
-  "abstract": "Monitoring planned driving trajectories requires accurately estimating the collision likelihood with actors whose motion is itself impacted by the ego motion. Existing classical approaches are often limited by the quality of their forecasting model. Vision-language models (VLMs) have shown promise in reasoning about the consequences of high-level actions, yet their approximate predictions are unsuitable for safety-critical applications such as autonomous driving. Conformal prediction (CP) has emerged as a data-driven framework for quantifying the uncertainty of black-box model predictions. We propose Split Label-Localized Conformal Prediction (SLLCP), a post-hoc calibration layer over frozen VLMs that transforms their unreliable predictions into probabilistically calibrated safety prediction sets. We consider how the ability to estimate safety can depend on the observed driving scene and introduce a localized procedure that upweights relevant past experience when calculating uncertainty thresholds. We provide label-conditional finite-sample distribution-free coverage under exchangeability. Evaluated over 15k CARLA trajectories from unseen scenarios, SLLCP correctly flags 89.6% of collision-causing trajectories with a Qwen backbone and 88.4% with a Cosmos backbone, while the base VLMs only flagged 4.6% and 39.1% of the collision-causing trajectories, respectively. These results indicate that local, label-conditional calibration can reduce missed unsafe trajectories.",
-  "keywords": [
-   "conformal prediction",
-   "vision-language models",
-   "trajectory safety monitoring",
-   "uncertainty quantification",
-   "autonomous driving",
-   "calibrated safety prediction sets"
-  ],
-  "relevance": "Yes",
-  "why": "Proposes a conformal calibration method over VLMs to reliably flag collision-causing driving trajectories in CARLA, directly addressing safety of planned trajectories in autonomous driving.",
-  "citation_count": 0,
-  "screened_date": "2026-10-05"
- },
- {
-  "title": "Filter-Aware Fine-Tuning for Safe Humanoid Whole-Body Tracking",
-  "url": "https://arxiv.org/abs/2610.02341",
-  "authors": "Pranit Mohnot et al",
-  "venue": "arXiv 2610.02341",
-  "year": "2026",
-  "layer": "Action and Interaction",
-  "subcat": "Robot Control",
-  "arxiv_id": "2610.02341",
-  "abstract": "Safe whole-body motion is essential for deploying humanoid robots in unstructured environments. Modern humanoid control commonly separates reference specification from execution, with a planner, teleoperator, or motion generator providing a reference that a reinforcement-learning policy tracks through dynamically feasible whole-body control. Runtime safety filters, such as control barrier functions (CBFs), offer a promising approach for enforcing newly introduced constraints via interventions on the tracker's outputs. We show, however, that treating the tracking policy and safety filter independently induces fundamental mismatches, as filtering alters both the executed actions and the induced state distribution. We study this policy-filter interface through case studies that isolate dynamics, objective, and information mismatches, highlight their root causes, and use these insights to develop CoFiT (Constrained Filter-aware Tuning), a filter-aware fine-tuning method for pretrained trackers. Across diverse constraint scenes, CoFiT reduces violation time relative to filter-only training by 91% on TWIST2 and 21% on SONIC, while requiring smaller safety filter corrections. On Unitree G1 hardware, CoFiT reduces violation time by 83% for TWIST2 and completes every trial without operator intervention, whereas 50% of baseline trials require an operator stop. Together, these results provide actionable insights into policy-filter interactions and establish design principles for integrating learned trackers with runtime safety filters.",
-  "keywords": [
-   "humanoid robot control",
-   "safety filters",
-   "control barrier functions",
-   "reinforcement learning",
-   "sim-to-real transfer",
-   "whole-body tracking"
-  ],
-  "relevance": "Yes",
-  "why": "Directly addresses safety of learned humanoid control policies by studying policy–safety-filter interactions and proposing a filter-aware fine-tuning method to reduce constraint violations on real hardware.",
-  "citation_count": 0,
-  "screened_date": "2026-10-05"
  }
 ]
