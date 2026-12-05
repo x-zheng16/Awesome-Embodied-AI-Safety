@@ -1,5 +1,9 @@
 [
  {
+  "date": "2026/12/05",
+  "md": "Follow our daily paper picks on **[小红书 (Xiaohongshu)](https://www.xiaohongshu.com/user/profile/5d08cc14000000001601cc61)**: every day we pick the **5** strongest embodied-AI-safety papers from the [Screened feed](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/screened.html) and post them as an illustrated digest. The Screened feed is back on daily updates, with every day from 2026-10-22 to 2026-12-04 backfilled."
+ },
+ {
   "date": "2026/07/08",
   "md": "Added **sorting** and HuggingFace-style **▲ upvoting** to all three paper views — the [catalog](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/), the [Paper Reader](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/papers.html), and the [Screened feed](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/screened.html): sort by date or title (plus citations and relevance on the screened feed), and upvote any paper from any view (votes are shared across the site). Also fixed the catalog search to correctly hide non-matching papers, and cleaned up the hero banner."
  },
