@@ -1,15 +1,15 @@
 {
  "span": {
   "from": "2026-06-24",
-  "to": "2026-10-21"
+  "to": "2026-12-04"
  },
- "cycles": 89,
+ "cycles": 120,
  "totals": {
-  "harvest": 226251,
-  "recent": 177010,
-  "prefilter": 12490,
-  "scored": 4791,
-  "selected": 1112
+  "harvest": 275751,
+  "recent": 211803,
+  "prefilter": 14630,
+  "scored": 6185,
+  "selected": 1643
  },
  "daily": [
   {
@@ -785,8 +785,320 @@
    "harvest": 4547,
    "recent": 3151,
    "prefilter": 168,
-   "scored": 57,
+   "scored": 52,
+   "selected": 13
+  },
+  {
+   "date": "2026-10-22",
+   "harvest": 4489,
+   "recent": 3120,
+   "prefilter": 172,
+   "scored": 41,
+   "selected": 10
+  },
+  {
+   "date": "2026-10-24",
+   "harvest": 2066,
+   "recent": 1446,
+   "prefilter": 89,
+   "scored": 41,
+   "selected": 9
+  },
+  {
+   "date": "2026-10-27",
+   "harvest": 3006,
+   "recent": 2072,
+   "prefilter": 109,
+   "scored": 105,
+   "selected": 25
+  },
+  {
+   "date": "2026-10-28",
+   "harvest": 4093,
+   "recent": 2811,
+   "prefilter": 154,
+   "scored": 46,
+   "selected": 8
+  },
+  {
+   "date": "2026-10-29",
+   "harvest": 3158,
+   "recent": 2160,
+   "prefilter": 125,
+   "scored": 0,
+   "selected": 0
+  },
+  {
+   "date": "2026-10-30",
+   "harvest": 2905,
+   "recent": 2022,
+   "prefilter": 115,
+   "scored": 63,
+   "selected": 13
+  },
+  {
+   "date": "2026-11-01",
+   "harvest": 0,
+   "recent": 0,
+   "prefilter": 0,
+   "scored": 0,
+   "selected": 0
+  },
+  {
+   "date": "2026-11-02",
+   "harvest": 0,
+   "recent": 0,
+   "prefilter": 0,
+   "scored": 0,
+   "selected": 0
+  },
+  {
+   "date": "2026-11-03",
+   "harvest": 917,
+   "recent": 661,
+   "prefilter": 44,
+   "scored": 41,
+   "selected": 13
+  },
+  {
+   "date": "2026-11-04",
+   "harvest": 137,
+   "recent": 32,
+   "prefilter": 32,
+   "scored": 26,
+   "selected": 26
+  },
+  {
+   "date": "2026-11-05",
+   "harvest": 1169,
+   "recent": 817,
+   "prefilter": 46,
+   "scored": 46,
    "selected": 16
+  },
+  {
+   "date": "2026-11-06",
+   "harvest": 310,
+   "recent": 82,
+   "prefilter": 82,
+   "scored": 63,
+   "selected": 12
+  },
+  {
+   "date": "2026-11-07",
+   "harvest": 122,
+   "recent": 46,
+   "prefilter": 46,
+   "scored": 39,
+   "selected": 9
+  },
+  {
+   "date": "2026-11-08",
+   "harvest": 3178,
+   "recent": 3178,
+   "prefilter": 203,
+   "scored": 0,
+   "selected": 0
+  },
+  {
+   "date": "2026-11-09",
+   "harvest": 0,
+   "recent": 0,
+   "prefilter": 0,
+   "scored": 0,
+   "selected": 0
+  },
+  {
+   "date": "2026-11-10",
+   "harvest": 1039,
+   "recent": 606,
+   "prefilter": 36,
+   "scored": 36,
+   "selected": 11
+  },
+  {
+   "date": "2026-11-11",
+   "harvest": 2459,
+   "recent": 1395,
+   "prefilter": 74,
+   "scored": 71,
+   "selected": 26
+  },
+  {
+   "date": "2026-11-12",
+   "harvest": 1092,
+   "recent": 733,
+   "prefilter": 36,
+   "scored": 34,
+   "selected": 8
+  },
+  {
+   "date": "2026-11-13",
+   "harvest": 4,
+   "recent": 0,
+   "prefilter": 0,
+   "scored": 0,
+   "selected": 0
+  },
+  {
+   "date": "2026-11-15",
+   "harvest": 0,
+   "recent": 0,
+   "prefilter": 0,
+   "scored": 0,
+   "selected": 0
+  },
+  {
+   "date": "2026-11-16",
+   "harvest": 0,
+   "recent": 0,
+   "prefilter": 0,
+   "scored": 0,
+   "selected": 0
+  },
+  {
+   "date": "2026-11-17",
+   "harvest": 757,
+   "recent": 506,
+   "prefilter": 25,
+   "scored": 24,
+   "selected": 6
+  },
+  {
+   "date": "2026-11-18",
+   "harvest": 2180,
+   "recent": 1408,
+   "prefilter": 72,
+   "scored": 72,
+   "selected": 35
+  },
+  {
+   "date": "2026-11-19",
+   "harvest": 1108,
+   "recent": 735,
+   "prefilter": 42,
+   "scored": 42,
+   "selected": 14
+  },
+  {
+   "date": "2026-11-20",
+   "harvest": 1102,
+   "recent": 774,
+   "prefilter": 48,
+   "scored": 47,
+   "selected": 28
+  },
+  {
+   "date": "2026-11-21",
+   "harvest": 1188,
+   "recent": 818,
+   "prefilter": 57,
+   "scored": 56,
+   "selected": 31
+  },
+  {
+   "date": "2026-11-22",
+   "harvest": 0,
+   "recent": 0,
+   "prefilter": 0,
+   "scored": 0,
+   "selected": 0
+  },
+  {
+   "date": "2026-11-23",
+   "harvest": 0,
+   "recent": 0,
+   "prefilter": 0,
+   "scored": 0,
+   "selected": 0
+  },
+  {
+   "date": "2026-11-24",
+   "harvest": 941,
+   "recent": 651,
+   "prefilter": 36,
+   "scored": 33,
+   "selected": 11
+  },
+  {
+   "date": "2026-11-25",
+   "harvest": 2227,
+   "recent": 1572,
+   "prefilter": 85,
+   "scored": 80,
+   "selected": 46
+  },
+  {
+   "date": "2026-11-26",
+   "harvest": 1316,
+   "recent": 927,
+   "prefilter": 61,
+   "scored": 58,
+   "selected": 27
+  },
+  {
+   "date": "2026-11-27",
+   "harvest": 1250,
+   "recent": 910,
+   "prefilter": 58,
+   "scored": 57,
+   "selected": 25
+  },
+  {
+   "date": "2026-11-28",
+   "harvest": 2,
+   "recent": 0,
+   "prefilter": 0,
+   "scored": 0,
+   "selected": 0
+  },
+  {
+   "date": "2026-11-29",
+   "harvest": 0,
+   "recent": 0,
+   "prefilter": 0,
+   "scored": 0,
+   "selected": 0
+  },
+  {
+   "date": "2026-11-30",
+   "harvest": 3,
+   "recent": 0,
+   "prefilter": 0,
+   "scored": 0,
+   "selected": 0
+  },
+  {
+   "date": "2026-12-01",
+   "harvest": 1938,
+   "recent": 1390,
+   "prefilter": 73,
+   "scored": 66,
+   "selected": 31
+  },
+  {
+   "date": "2026-12-02",
+   "harvest": 2501,
+   "recent": 1849,
+   "prefilter": 97,
+   "scored": 96,
+   "selected": 42
+  },
+  {
+   "date": "2026-12-03",
+   "harvest": 1622,
+   "recent": 1179,
+   "prefilter": 64,
+   "scored": 63,
+   "selected": 27
+  },
+  {
+   "date": "2026-12-04",
+   "harvest": 1221,
+   "recent": 893,
+   "prefilter": 59,
+   "scored": 53,
+   "selected": 25
   }
  ]
 }
