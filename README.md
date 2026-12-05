@@ -9,13 +9,14 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Papers](https://img.shields.io/badge/Papers-559-blue.svg)](#surveyed-papers)
+[![Xiaohongshu](https://img.shields.io/badge/小红书-Daily%205%20Picks-ff2442.svg)](https://www.xiaohongshu.com/user/profile/5d08cc14000000001601cc61)
 [![Screened Papers](https://img.shields.io/badge/Screened-Daily%20Feed-e67e22.svg)](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/screened.html)
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/x-zheng16/Awesome-Embodied-AI-Safety/pulls)
 [![GitHub stars](https://img.shields.io/github/stars/x-zheng16/Awesome-Embodied-AI-Safety?style=social)](https://github.com/x-zheng16/Awesome-Embodied-AI-Safety)
 
 **A comprehensive survey and the first unified safety framework for embodied AI, covering 500+ key works across perception, cognition, planning, interaction, and agentic systems.**
 
-[[arXiv]](https://arxiv.org/abs/2605.02900) | [[Website]](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/) | [[Latest Screened Papers]](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/screened.html)
+[[arXiv]](https://arxiv.org/abs/2605.02900) | [[Website]](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/) | [[Latest Screened Papers]](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/screened.html) | [[小红书 Daily Picks]](https://www.xiaohongshu.com/user/profile/5d08cc14000000001601cc61)
 
 </div>
 
@@ -71,6 +72,7 @@
 ## 🔥 News
 
 <!-- NEWS:START -->
+- **[2026/12/05]** Follow our daily paper picks on **[小红书 (Xiaohongshu)](https://www.xiaohongshu.com/user/profile/5d08cc14000000001601cc61)**: every day we pick the **5** strongest embodied-AI-safety papers from the [Screened feed](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/screened.html) and post them as an illustrated digest. The Screened feed is back on daily updates, with every day from 2026-10-22 to 2026-12-04 backfilled.
 - **[2026/07/08]** Added **sorting** and HuggingFace-style **▲ upvoting** to all three paper views — the [catalog](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/), the [Paper Reader](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/papers.html), and the [Screened feed](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/screened.html): sort by date or title (plus citations and relevance on the screened feed), and upvote any paper from any view (votes are shared across the site). Also fixed the catalog search to correctly hide non-matching papers, and cleaned up the hero banner.
 - **[2026/07/04]** The [project page](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/) now runs on a self-hosted backend: a durable visitor counter and **HuggingFace-style upvoting** on every paper — click the ▲ button on any entry to vote for the work you find most useful.
 - **[2026/07/04]** Refreshed the [project page](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/): refined typography and spacing, a solid-accent call-to-action, per-taxonomy-layer accent theming across the paper list, a News timeline, and accessibility touches (focus rings, reduced-motion) with tighter tablet and mobile layouts.
