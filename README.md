@@ -829,10 +829,10 @@ We review **562** papers across five capability layers of embodied AI. The taxon
 
 ## Other Related Works
 
-33 cited works beyond the five-layer attack and defense taxonomy, grouped by type.
+34 cited works beyond the five-layer attack and defense taxonomy, grouped by type.
 
 <details open>
-<summary><b>Surveys & Reviews</b> (13)</summary>
+<summary><b>Surveys & Reviews</b> (14)</summary>
 
 - [A Survey on Adversarial Robustness of LiDAR-based Machine Learning Perception in Autonomous Vehicles](https://arxiv.org/abs/2411.13778). Kim and Kaur. *arXiv 2411.13778*, 2024.
 - [SoK: Rethinking Sensor Spoofing Attacks against Robotic Vehicles from a Systematic View](https://scholar.google.com/scholar?q=SoK%3A+Rethinking+Sensor+Spoofing+Attacks+against+Robotic+Vehicles+from+a+Systematic+View). Xu et al. *In IEEE EuroS&P*, 2022.
@@ -847,6 +847,7 @@ We review **562** papers across five capability layers of embodied AI. The taxon
 - [A Comprehensive Survey in LLM (-Agent) Full Stack Safety: Data, Training and Deployment](https://arxiv.org/abs/2504.15585). Wang et al. *arXiv 2504.15585*, 2025.
 - [Safety of Embodied Navigation: A Survey](https://arxiv.org/abs/2508.05855). Wang et al. *arXiv 2508.05855*, 2025.
 - [A Survey of Safety on Large Vision-Language Models: Attacks, Defenses and Evaluations](https://arxiv.org/abs/2502.14881). Ye et al. *arXiv 2502.14881*, 2025.
+- [Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey](https://doi.org/10.20944/preprints202612.0221.v1). Zheng et al. *Preprints.org*, 2026
 </details>
 
 <details open>
