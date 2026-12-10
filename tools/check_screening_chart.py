@@ -40,6 +40,14 @@ def deterministic(tmp: Path) -> None:
         ), name
 
 
+def luminance(hex_color: str) -> float:
+    channels = (n / 255 for n in bytes.fromhex(hex_color[1:]))
+    return sum(
+        weight * (c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4)
+        for weight, c in zip((0.2126, 0.7152, 0.0722), channels, strict=True)
+    )
+
+
 def missing_day(tmp: Path) -> None:
     stats = tmp / "stats.json"
     stats.write_text(
@@ -62,6 +70,14 @@ def missing_day(tmp: Path) -> None:
         sat, sun, mon, tue = svg.findall(".//s:g[@id='calendar']//s:rect", SVG)
         assert sun.attrib["fill"] == mon.attrib["fill"] != sat.attrib["fill"], name
         assert sun.attrib["fill"] != tue.attrib["fill"], name
+        if name.endswith("-dark.svg"):
+            low = luminance(sat.attrib["fill"])
+            surface = svg.findall("s:rect", SVG)[0].attrib["fill"]
+            background = max(luminance(sun.attrib["fill"]), luminance(surface))
+            ratio = (low + 0.05) / (background + 0.05)
+            assert ratio >= 2, (
+                f"Low-count dark cell contrast {ratio:.2f}:1, expected at least 2:1"
+            )
         assert float(sat.attrib["x"]) < float(sun.attrib["x"]), name
         assert sun.attrib["x"] == mon.attrib["x"], name
         assert (
