@@ -14,7 +14,7 @@ Project page: https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/
 ## Repository Structure
 
 ```
-README.md          # Paper list (source of truth for paper entries)
+README.md          # Paper list, generated from docs/papers.json
 CLAUDE.md          # This file — agent instructions
 paper.pdf          # Survey paper
 CITATION.cff       # Machine-readable citation metadata
@@ -75,13 +75,14 @@ The structure is:
 
 ## How to Add a Paper
 
+`docs/papers.json` is the source of every paper entry and count; `docs/sync_papers.py`
+renders it into `README.md`, `docs/index.html` and `llms.txt`.
+
 1. Identify the correct layer and subcategory using the taxonomy above.
-2. Format the entry as shown above.
-3. Insert it under the appropriate `<details>` section in `README.md`.
-4. Update the paper count in the `<summary>` tag for that subcategory.
-5. Update the layer-level count in the `<summary>` tag.
-6. Update the count in the table at the top of `## Surveyed Papers`.
-7. Open a PR — the GitHub Action will auto-review if you use the `paper-submission` issue first.
+2. Append a row to `docs/papers.json` with the next `id` (same fields as its neighbours).
+3. Run `python3 docs/sync_papers.py`, then `python3 docs/sync_papers.py --check` and
+   `python3 docs/check_counts.py`.
+4. Open a PR — the GitHub Action will auto-review if you use the `paper-submission` issue first.
 
 ## Automated Paper Review
 
@@ -109,18 +110,12 @@ the `docs/` folder on `main`.
 When helping a user contribute to this repository:
 
 1. **Adding a paper**: read the taxonomy table, pick the most specific subcategory,
-   format the entry, insert in the right `<details>` block, update all counts.
+   and follow "How to Add a Paper"; never edit paper lines or counts by hand.
 
-2. **Updating paper counts**: counts appear in three places — the subcategory
-   `<summary>`, the layer `<summary>`, and the summary table. Update all three.
-
-3. **Updating the project page**: the stats strip in `docs/index.html` shows
-   aggregate counts — update them when total paper count changes significantly.
-
-4. **Do not modify**: `paper.pdf`, `CITATION.cff`, `assets/` images, or
+2. **Do not modify**: `paper.pdf`, `CITATION.cff`, `assets/` images, or
    `.github/workflows/` without explicit maintainer approval.
 
-5. **Branch naming**: `feat/add-<topic>-papers` for new papers,
+3. **Branch naming**: `feat/add-<topic>-papers` for new papers,
    `fix/<description>` for corrections, `docs/<description>` for page updates.
 
 ## Citation
