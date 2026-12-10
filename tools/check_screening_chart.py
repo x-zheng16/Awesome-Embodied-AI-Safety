@@ -80,6 +80,7 @@ if __name__ == "__main__":
         "screening.deterministic": deterministic,
         "screening.missing_day": missing_day,
     }
-    with TemporaryDirectory() as scratch:
-        for scenario in sys.argv[1:] or scenarios:
+    for scenario in sys.argv[1:] or scenarios:
+        with TemporaryDirectory() as scratch:
             scenarios[scenario](Path(scratch))
+        print(f"submit-scenario: {scenario}")
