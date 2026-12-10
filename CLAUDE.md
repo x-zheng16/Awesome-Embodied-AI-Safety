@@ -24,7 +24,9 @@ assets/            # Images used in README and project page
   overview.png
   structure.png
 docs/
-  index.html       # GitHub Pages project page (single-file, no build step)
+  index.html       # GitHub Pages project page
+  css/, js/, img/  # Project page styles, scripts and WebP images
+  tailwind.css     # Generated stylesheet served as-is
 .github/
   ISSUE_TEMPLATE/
     paper-submission.md   # Template for contributors submitting papers
@@ -97,13 +99,17 @@ To enable: add `ANTHROPIC_API_KEY` to repo Settings → Secrets → Actions.
 
 ## Project Page (docs/index.html)
 
-The project page is a single self-contained HTML file served via GitHub Pages from
-the `docs/` folder on `main`.
-- No build step — edit `docs/index.html` directly.
-- All asset paths use absolute `raw.githubusercontent.com` URLs (not relative `../assets/`).
-- Fonts: Crimson Pro (headings) + Atkinson Hyperlegible (body) via Google Fonts.
-- Do not add JavaScript frameworks or build dependencies.
-- To update paper counts or add sections, edit the HTML directly.
+GitHub Pages serves `docs/` as-is. After changing Tailwind classes in the homepage or its scripts, rebuild and commit `docs/tailwind.css`:
+
+```sh
+pnpm --dir tools install --frozen-lockfile && pnpm --dir tools build:site-css
+```
+
+To check the three pages in Chromium after installing the tools:
+
+```sh
+pnpm --dir tools exec playwright install chromium && pnpm --dir tools check:site
+```
 
 ## Contribution Guidelines for Agents
 

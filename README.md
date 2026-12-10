@@ -936,6 +936,11 @@ Curated external resources on frontier AI safety beyond the surveyed papers:
 
 - [Frontier AI Safety Policies](https://metr.org/fsp) -- METR's resource on frontier AI developers' safety policies and commitments.
 
+## Maintaining the site: layout
+
+[`.submit-scenarios`](.submit-scenarios) lists the site checks, run in Chrome by [`tools/check-site.mjs`](tools/check-site.mjs).
+Rebuild the CSS: `pnpm --dir tools install --frozen-lockfile && pnpm --dir tools build:site-css`.
+
 ## Star History
 
 <a href="https://star-history.com/#x-zheng16/Awesome-Embodied-AI-Safety&Date">

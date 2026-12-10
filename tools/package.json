@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "scripts": {
+    "build:site-css": "tailwindcss --config tailwind.config.cjs --output ../docs/tailwind.css --minify",
+    "check:site": "node check-site.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.61.1",
+    "tailwindcss": "3.4.17"
+  }
+}
