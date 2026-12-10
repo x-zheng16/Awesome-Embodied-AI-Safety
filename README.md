@@ -914,6 +914,12 @@ Contributions are welcome and encouraged! If you find relevant papers missing fr
 
 Please follow the existing format: `[Paper Title](Google Scholar link). Authors. *Venue*, Year.`
 
+### Screening chart layout
+
+`docs/screening_stats.json` feeds the chart in `assets/`. After updating the stats, regenerate both themes with `python3 tools/gen_screening_chart.py --stats docs/screening_stats.json --out-dir assets`.
+
+`.submit-scenarios` lists the checks run by `python3 tools/check_screening_chart.py`.
+
 ## Citation
 
 If you find this survey useful, please cite our paper:
