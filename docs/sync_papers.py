@@ -160,7 +160,8 @@ def render_index(text, all_papers, groups, cfg, warnings, check=False):
         want = {p["title"] for p in papers}
         if (check and cur != want) or (cur - want):
             sys.exit(f"FATAL [index.html/{name}]: membership drift\n  +{want - cur}\n  -{cur - want}")
-        inner = "\n" + "\n".join("            " + gen_li(p, cfg, warnings) for p in papers) + "\n          "
+        items = "".join(gen_li(p, cfg, warnings) for p in papers)
+        inner = f"\n            {items}\n          "
         return f"{m.group(1)}{m.group(2)}{m.group(3)}{len(papers)}{m.group(5)}{inner}{m.group(7)}"
 
     new, n = pat.subn(repl, text)
