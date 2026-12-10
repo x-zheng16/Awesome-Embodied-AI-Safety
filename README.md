@@ -828,7 +828,7 @@ We review **561** papers across five capability layers of embodied AI. The taxon
 
 ## Other Related Works
 
-34 related works beyond the five-layer attack and defense taxonomy, grouped by type.
+34 cited works beyond the five-layer attack and defense taxonomy, grouped by type.
 
 <details open>
 <summary><b>Surveys & Reviews</b> (14)</summary>
@@ -846,7 +846,7 @@ We review **561** papers across five capability layers of embodied AI. The taxon
 - [A Comprehensive Survey in LLM (-Agent) Full Stack Safety: Data, Training and Deployment](https://arxiv.org/abs/2504.15585). Wang et al. *arXiv 2504.15585*, 2025.
 - [Safety of Embodied Navigation: A Survey](https://arxiv.org/abs/2508.05855). Wang et al. *arXiv 2508.05855*, 2025.
 - [A Survey of Safety on Large Vision-Language Models: Attacks, Defenses and Evaluations](https://arxiv.org/abs/2502.14881). Ye et al. *arXiv 2502.14881*, 2025.
-- [Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=LyL_d1YAAAAJ&citation_for_view=LyL_d1YAAAAJ:eQOLeE2rZwMC). Zheng et al. *Preprints.org*, 2026.
+- [Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey](https://doi.org/10.20944/preprints202612.0221.v1). Zheng et al. *Preprints.org*, 2026.
 </details>
 
 <details open>
