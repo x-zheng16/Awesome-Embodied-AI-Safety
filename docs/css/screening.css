@@ -48,8 +48,8 @@
     background: color-mix(in srgb, #2563EB calc(var(--lv, 1) * 22%), rgba(127,127,127,0.14));
   }
   #screening .daily-bars {
-    display: grid; grid-template-columns: repeat(auto-fill, minmax(18px, 1fr));
-    align-items: end; gap: 3px; height: 92px; margin-top: 16px; padding: 0 2px;
+    display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr);
+    align-items: end; gap: 1px; height: 92px; margin-top: 16px; padding: 0 2px;
   }
   #screening .db {
     position: relative; height: 100%; display: flex; flex-direction: column; justify-content: flex-end;
@@ -78,5 +78,5 @@
   @media (max-width: 620px) {
     #screening .fn-row { grid-template-columns: 84px 1fr auto; gap: 9px; }
     #screening .fn-label, #screening .fn-val { font-size: 12px; }
-    #screening .daily-bars { height: 78px; grid-template-columns: repeat(auto-fill, minmax(14px, 1fr)); }
+    #screening .daily-bars { height: 78px; }
   }
