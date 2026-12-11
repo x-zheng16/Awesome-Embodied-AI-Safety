@@ -12,10 +12,12 @@ import { chromium } from 'playwright';
 
 const docs = fileURLToPath(new URL('../docs/', import.meta.url));
 const assets = fileURLToPath(new URL('../assets/', import.meta.url));
-const sides = process.argv[2] ? { before: resolve(process.argv[2]), after: docs } : { after: docs };
-const pages = ['index', 'screened', 'papers'];
+const calendarScenario = 'site.screening-day-papers';
+const calendarOnly = process.argv[2] === calendarScenario;
+const sides = process.argv[2] && !calendarOnly ? { before: resolve(process.argv[2]), after: docs } : { after: docs };
+const pages = calendarOnly ? ['index'] : ['index', 'screened', 'papers'];
 const chartIds = ['vz-year', 'vz-sun', 'vz-donut', 'vz-bar'];
-const trials = Number(process.env.SITE_TRIALS ?? 0);
+const trials = calendarOnly ? 0 : Number(process.env.SITE_TRIALS ?? 0);
 const shots = process.env.SITE_SHOTS;
 const profiles = {
   loopback: { latency: 0, downloadThroughput: -1, uploadThroughput: -1 },
@@ -99,6 +101,65 @@ const server = createServer(async (req, res) => {
   }
 });
 
+async function checkScreeningCalendar(page, requests, snap) {
+  const { daily } = JSON.parse(await readFile(resolve(docs, 'screening_stats.json'), 'utf8'));
+  const papers = JSON.parse(await readFile(resolve(docs, 'screened.json'), 'utf8'));
+  const byDate = Map.groupBy(papers, (paper) => paper.screened_date);
+  const dates = daily.map((row) => row.date);
+  const [date] = dates.filter((day) => byDate.has(day))
+    .sort((a, b) => byDate.get(a).length - byDate.get(b).length);
+  const emptyDate = dates.find((day) => !byDate.has(day));
+  assert(date && emptyDate, 'Expected days with and without listed papers');
+
+  const loads = () => requests.filter((url) => url.endsWith('/screened.json')).length;
+  assert.equal(loads(), 0, 'Screened papers loaded before a calendar day was picked');
+  const calendar = page.getByRole('group', { name: 'Screening calendar' });
+  const button = (day) => calendar.getByRole('button', { name: new RegExp(`^${day}:`) });
+  const history = page.locator('#screening .hist-block');
+  const status = history.getByRole('status');
+  const list = history.getByRole('list');
+  const selected = calendar.getByRole('button', { pressed: true });
+  const day = button(date);
+  const emptyDay = button(emptyDate);
+  await page.addStyleTag({ content: 'html { scroll-behavior: auto !important }' });
+  const resume = Promise.withResolvers();
+  await page.route('**/screened.json', async (route) => {
+    await resume.promise;
+    await route.continue();
+  });
+  try {
+    await day.click({ timeout: 5000 });
+    await status.getByText('Loading screened papers…', { exact: false }).waitFor();
+    assert.equal(await day.getAttribute('aria-pressed'), 'true');
+    await day.click();
+    assert.equal(await status.textContent(), '');
+    await day.press('Enter');
+  } finally {
+    resume.resolve();
+  }
+  const expected = byDate.get(date).map((paper) => [paper.title, paper.url, paper.layer]);
+  const links = list.getByRole('link');
+  await links.first().waitFor();
+  assert.match(await status.textContent(), new RegExp(`^${date}:`));
+  assert.deepEqual(await links.evaluateAll((nodes) => nodes.map((link) => [
+    link.textContent, link.getAttribute('href'), link.nextElementSibling.textContent,
+  ])), expected);
+  assert.equal(await selected.count(), 1);
+  await snap('screening-day', history);
+
+  await emptyDay.click();
+  await status.getByText('No papers listed for this day.', { exact: false }).waitFor();
+  assert.equal(await links.count(), 0);
+  assert.equal(await day.getAttribute('aria-pressed'), 'false');
+  assert.equal(await emptyDay.getAttribute('aria-pressed'), 'true');
+  await snap('screening-empty', history);
+
+  await emptyDay.press('Space');
+  assert.equal(await selected.count(), 0);
+  assert.equal(await status.textContent(), '');
+  assert.equal(loads(), 1, 'Expected to reuse the first calendar request');
+}
+
 async function visit(side, name, { profile, viewport = { width: 1440, height: 960 }, theme = 'dark', deviceScaleFactor = 1, run = 0 } = {}) {
   const context = await browser.newContext({ viewport, deviceScaleFactor, reducedMotion: 'reduce' });
   const errors = [];
@@ -136,6 +197,19 @@ async function visit(side, name, { profile, viewport = { width: 1440, height: 96
     } else {
       await page.locator('#cards .card-title').first().waitFor({ timeout: 45000 });
     }
+    const snap = async (label, locator) => {
+      if (!shots) return;
+      const path = `${shots}/${side}-${name}-${viewport.width}-${theme}-${label}.png`;
+      if (locator) {
+        await locator.evaluate((el) => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
+        await locator.screenshot({ path, animations: 'disabled' });
+      } else await page.screenshot({ path, animations: 'disabled' });
+    };
+    if (calendarOnly) {
+      await checkScreeningCalendar(page, requests, snap);
+      assert.deepEqual(errors, []);
+      return { name, viewport, theme };
+    }
     await page.waitForFunction(() => [...document.fonts].some((font) => font.family === 'Inter' && font.status === 'loaded'));
     await page.waitForLoadState('networkidle');
     const sample = await page.evaluate(() => {
@@ -152,14 +226,6 @@ async function visit(side, name, { profile, viewport = { width: 1440, height: 96
       return { side, name, profile, run, ...sample, main: Object.fromEntries(metrics.filter((m) => /^(Task|Script|Layout|RecalcStyle)Duration$/.test(m.name)).map((m) => [m.name, Math.round(m.value * 1000)])) };
     }
     await page.addStyleTag({ content: 'html { scroll-behavior: auto !important }' });
-    const snap = async (label, locator) => {
-      if (!shots) return;
-      const path = `${shots}/${side}-${name}-${viewport.width}-${theme}-${label}.png`;
-      if (locator) {
-        await locator.evaluate((el) => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
-        await locator.screenshot({ path, animations: 'disabled' });
-      } else await page.screenshot({ path, animations: 'disabled' });
-    };
     await snap('top');
     if (name === 'index') {
       const chartLoads = () => requests.filter((url) => /\/cdn\/echarts\.js$|\/papers\.json$/.test(url)).length;
@@ -236,6 +302,7 @@ try {
       }
     }
   }
+  if (calendarOnly) console.log(`submit-scenario: ${calendarScenario}`);
 } finally {
   await browser?.close();
   await new Promise((done) => server.close(done));
