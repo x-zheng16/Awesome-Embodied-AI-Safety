@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
-import { readFile, mkdir } from 'node:fs/promises';
+import { readFile, mkdir, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { createServer } from 'node:http';
 import { once } from 'node:events';
 import { extname, resolve } from 'node:path';
@@ -30,13 +31,18 @@ const cdns = {
   'echarts.js': 'https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js',
 };
 const fontUA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36';
+const downloads = fileURLToPath(new URL('./.cache/', import.meta.url));
 const download = async (url) => {
-  const args = ['-fsSL', '--max-time', '30', '-A', fontUA, url];
-  const child = spawn('curl', args);
+  const file = resolve(downloads, createHash('sha256').update(url).digest('hex'));
+  try { return await readFile(file); } catch {}
+  const child = spawn('curl', ['-fsSL', '--max-time', '120', '-A', fontUA, url]);
   const chunks = [];
   child.stdout.on('data', (data) => chunks.push(data));
   assert.equal((await once(child, 'close'))[0], 0, url);
-  return Buffer.concat(chunks);
+  const body = Buffer.concat(chunks);
+  await mkdir(downloads, { recursive: true });
+  await writeFile(file, body);
+  return body;
 };
 const zip = promisify(gzip);
 const cache = new Map();
@@ -204,6 +210,7 @@ async function visit(side, name, { profile, viewport = { width: 1440, height: 96
   }
 }
 
+await Promise.all(Object.values(cdns).map(download));
 server.listen(0, '127.0.0.1');
 await once(server, 'listening');
 const origin = `http://127.0.0.1:${server.address().port}`;
