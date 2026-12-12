@@ -914,12 +914,6 @@ Contributions are welcome and encouraged! If you find relevant papers missing fr
 
 Please follow the existing format: `[Paper Title](Google Scholar link). Authors. *Venue*, Year.`
 
-### Screening chart layout
-
-`docs/screening_stats.json` feeds the chart in `assets/`. After updating the stats, regenerate both themes with `python3 tools/gen_screening_chart.py --stats docs/screening_stats.json --out-dir assets`.
-
-`.submit-scenarios` lists the checks run by `python3 tools/check_screening_chart.py`.
-
 ## Citation
 
 If you find this survey useful, please cite our paper:
@@ -956,8 +950,9 @@ Curated external resources on frontier AI safety beyond the surveyed papers:
 
 ## Maintaining the site: layout
 
-[`.submit-scenarios`](.submit-scenarios) lists the site checks, run in Chrome by [`tools/check-site.mjs`](tools/check-site.mjs).
+[`.submit-scenarios`](.submit-scenarios) lists the site checks: the page check runs in Chrome by [`tools/check-site.mjs`](tools/check-site.mjs), the screening-chart checks by [`tools/check_screening_chart.py`](tools/check_screening_chart.py).
 Rebuild the CSS: `pnpm --dir tools install --frozen-lockfile && pnpm --dir tools build:site-css`.
+Regenerate the screening chart from `docs/screening_stats.json`: `python3 tools/gen_screening_chart.py --stats docs/screening_stats.json --out-dir assets`.
 
 ## Star History
 
