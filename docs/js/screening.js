@@ -8,7 +8,7 @@ window.addEventListener('load', () => {
     { key: 'selected',  name: 'Selected',    c: '#2563EB' }
   ];
   function fmt(n) { return (n || 0).toLocaleString('en-US'); }
-  function esc(s) { return String(s).replace(/[&<>]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[ch])); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch])); }
   function parseDay(iso) {
     var p = (iso || '').split('-');
     return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2]));
@@ -49,16 +49,75 @@ window.addEventListener('load', () => {
   }
   function calendarCell(key, row, first, last, latestDate, maxSel) {
     const inSpan = key >= first && key <= last;
+    if (!inSpan) return '<div class="cal-cell" aria-hidden="true"></div>';
     const sel = row ? (row.selected || 0) : 0;
-    const lv = row ? levelOf(sel, maxSel) : 0;
-    const title = inSpan
-      ? (row
-          ? `${key}: harvest ${fmt(row.harvest || 0)} → selected ${fmt(sel)}`
-          : `${key}: no run`)
-      : key;
-    const cls = `cal-cell${inSpan ? (row ? ' has' : ' is-empty') : ''}${key === latestDate ? ' is-latest' : ''}`;
-    const style = row && sel > 0 ? ` style="--sc-level:${lv};--sc-color:#2563EB"` : '';
-    return `<div class="${cls}"${style} title="${esc(title)}"></div>`;
+    const title = row ? `${key}: ${fmt(sel)} selected from ${fmt(row.harvest)} harvested` : `${key}: no run`;
+    const cls = `cal-cell ${row ? 'has' : 'is-empty'}${key === latestDate ? ' is-latest' : ''}`;
+    const style = sel > 0 ? ` style="--sc-level:${levelOf(sel, maxSel)};--sc-color:#2563EB"` : '';
+    return `<button type="button" class="${cls}" data-date="${key}"${style} aria-label="${esc(title)}" aria-pressed="false" title="${esc(title)}"></button>`;
+  }
+
+  function wireCalendar(cal) {
+    const status = document.getElementById('screenDayStatus');
+    const list = document.getElementById('screenDayList');
+    let selected = null;
+    let loading = false;
+    let papers;
+
+    function paintDay(date) {
+      const matches = papers.filter((paper) => paper.screened_date === date);
+      const noun = matches.length === 1 ? 'paper' : 'papers';
+      const summary = matches.length ? `${fmt(matches.length)} screened ${noun}` : 'No papers listed for this day.';
+      status.textContent = `${date}: ${summary}`;
+      list.replaceChildren(...matches.map((paper) => {
+        const row = document.createElement('li');
+        const link = document.createElement('a');
+        const layer = document.createElement('span');
+        link.textContent = paper.title;
+        if (/^https?:\/\//i.test(paper.url)) link.href = paper.url;
+        layer.textContent = paper.layer;
+        row.append(link, layer);
+        return row;
+      }));
+      list.hidden = !matches.length;
+    }
+
+    async function loadPapers() {
+      loading = true;
+      try {
+        const response = await fetch('screened.json');
+        if (!response.ok) throw new Error('Could not load screened papers');
+        papers = await response.json();
+      } catch {
+        if (selected) status.textContent = `${selected.dataset.date}: Could not load screened papers. Pick a day to try again.`;
+        return;
+      } finally {
+        loading = false;
+      }
+      if (selected) paintDay(selected.dataset.date);
+    }
+
+    cal.addEventListener('click', (event) => {
+      const button = event.target.closest('button[data-date]');
+      if (!button) return;
+      selected?.setAttribute('aria-pressed', 'false');
+      list.replaceChildren();
+      list.hidden = true;
+      status.textContent = '';
+      if (selected === button) {
+        selected = null;
+        return;
+      }
+      selected = button;
+      button.setAttribute('aria-pressed', 'true');
+      const date = button.dataset.date;
+      if (papers) {
+        paintDay(date);
+        return;
+      }
+      status.textContent = `${date}: Loading screened papers…`;
+      if (!loading) loadPapers();
+    });
   }
 
   function paintHistory(rows, latestDate) {
@@ -82,6 +141,7 @@ window.addEventListener('load', () => {
       cells.push(calendarCell(key, byDate[key], first, last, latestDate, maxSel));
     }
     cal.innerHTML = cells.join('');
+    wireCalendar(cal);
 
     bars.innerHTML = rows.map((r) => {
       var sel = r.selected || 0;

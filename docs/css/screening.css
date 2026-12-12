@@ -18,7 +18,8 @@
   #screening .hist-sub {
     font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; color: var(--text-muted); margin: 0;
   }
-  #screening .cal-wrap { overflow-x: auto; padding: 2px 0 4px; }
+  #screening .hist-instruction { margin: 0 2px 8px; color: var(--text-muted); font-size: 0.85rem; }
+  #screening .cal-wrap { overflow-x: auto; padding: 3px 3px 4px; }
   #screening .cal {
     display: grid;
     grid-auto-flow: column;
@@ -38,6 +39,10 @@
   }
   #screening .cal-cell.is-latest { outline: 1px solid var(--accent); outline-offset: 1px; }
   #screening .cal-cell.is-empty { background: rgba(127,127,127,0.08); }
+  #screening button.cal-cell { padding: 0; border: 0; cursor: pointer; }
+  #screening .cal-cell[aria-pressed="true"] { outline: 2px solid var(--text); outline-offset: 0; }
+  #screening .cal-cell:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  #screening .cal-cell[aria-pressed="true"]:focus-visible { box-shadow: inset 0 0 0 2px var(--text); }
   #screening .cal-legend {
     display: flex; align-items: center; justify-content: flex-end; gap: 5px;
     margin: 10px 2px 0; font-family: 'JetBrains Mono', ui-monospace, monospace;
@@ -46,6 +51,23 @@
   #screening .cal-legend i {
     display: inline-block; width: 11px; height: 11px; border-radius: 2px;
     background: color-mix(in srgb, #2563EB calc(var(--lv, 1) * 22%), rgba(127,127,127,0.14));
+  }
+  #screening .day-status:not(:empty) {
+    margin: 14px 2px 0; color: var(--text-muted); font-size: 0.85rem;
+  }
+  #screening .day-list { margin: 8px 0 0; padding: 0; list-style: none; }
+  #screening .day-list li {
+    margin-top: 5px; padding: 7px 10px; border-radius: 5px; background: var(--bg-alt);
+  }
+  #screening .day-list a {
+    font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 0.95rem; font-weight: 600;
+    text-decoration: underline; text-decoration-color: var(--text-muted); text-underline-offset: 0.15em;
+  }
+  #screening .day-list a:hover { color: var(--accent); }
+  #screening .day-list span {
+    display: inline-block; margin-left: 0.55rem; padding: 1px 6px; border-radius: 4px;
+    background: var(--bg-card); color: var(--text-muted);
+    font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.7rem;
   }
   #screening .daily-bars {
     display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr);
