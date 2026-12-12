@@ -1,5 +1,93 @@
 [
  {
+  "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+  "url": "https://arxiv.org/abs/2612.17331",
+  "authors": "Clinton Enwerem, John S. Baras, Calin Belta",
+  "venue": "arXiv 2612.17331",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.17331",
+  "abstract": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and withdrawal. Because contact Jacobians and gravity torques vary across the chain, floating-hand load checks can fail after arm inverse kinematics (IK), leaving downstream constraints unverified until trajectories and feedback barriers are evaluated. We present DexReach, a GPU-accelerated, task-driven whole-body grasp, contact-aware motion, and online safety formulation. DexReach runs batched GPU signed-distance closure, arm IK, posture re-closure, and a batched GPU interior-point LP to certify polyhedral task-wrench sets ($3.01\\times$ faster than C++ HiGHS at 3,584 LPs), ranks grasps lexicographically over receptacle-filtered GPU transfers ($15\\times$ faster detours, 0.72 ms/query) and parallel perturbed rollouts, co-optimizes motion and forces in $O(Tn_b^3)$ work via a banded GPU Gauss-Newton solver over $T$ paired-knot blocks of dimension $n_b$, and reuses the shared GPU primitives in an online tilt, barrier, and wrench safety filter. Across 177 objects and four embodiments, DexReach completed 24% to 182% more transfers than decoupled floating-hand selection (10.9% to 14.6% gain), exceeded static capacity ranking by 2.6% to 9.4% and BODex/FRoGGeR by 12.5% to 45.8%, solved 99.2% vs. 87.5% of constrained motion queries (CAMP), lifted 88% vs. 56% of HOPE trials (GraspGen-X), and raised perturbed concurrent bimanual completion from 49.4% to 65.4%. On a physical 26-DoF bimanual robot, DexReach fused depth onboard an 8 GB Jetson Orin NX in 1.51 s, gated displaced grasps via tactile feedback, and completed closed-loop relocation around moving obstacles on an RTX 5070 Ti (4.3 ms solve, 24.3 ms RTT) and 8 GB Orin NX (36.0 ms solve, 54.2 ms RTT).",
+  "keywords": [
+   "whole-body grasp planning",
+   "task-wrench feasibility",
+   "contact-aware motion planning",
+   "online safety filtering",
+   "dynamic obstacle avoidance"
+  ],
+  "relevance": "Yes",
+  "why": "DexReach filters robot motions online to enforce tilt, collision-avoidance, and wrench constraints, and demonstrates closed-loop manipulation around moving obstacles on a physical bimanual robot.",
+  "citation_count": 0,
+  "screened_date": "2026-12-12"
+ },
+ {
+  "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+  "url": "https://arxiv.org/abs/2612.17024",
+  "authors": "Diyuan Hou et al",
+  "venue": "arXiv 2612.17024",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.17024",
+  "abstract": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this limitation, we propose DoS-VLA, a two-stage framework comprising task-guided safety teacher construction and event-aware policy distillation. In the first stage, the teacher incorporates stage-dependent geometric goals into a control barrier function-based quadratic program to promote task progress under safety constraints. A reinforcement learning policy adaptively adjusts the guidance strength to balance adherence to nominal actions with progress toward these goals. In the second stage, event-aware flow matching distills the teacher's executed actions from successful, collision-free trajectories into a VLA student. The resulting student generates actions directly from observations and language instructions, without requiring privileged geometric information or online safety optimization. On SafeLIBERO, the adaptive teacher achieves a $64.25\\%$ safe success rate (SSR) across 32 task--level configurations. Event-aware sampling achieves $66.94\\%$ student SSR, compared with $64.50\\%$ for uniform sampling, while attaining an $81.00\\%$ task success rate.",
+  "keywords": [
+   "vision-language-action models",
+   "safe robotic manipulation",
+   "control barrier functions",
+   "event-aware policy distillation",
+   "collision avoidance"
+  ],
+  "relevance": "Yes",
+  "why": "DoS-VLA distills a safety-constrained controller into a VLA policy to help robots avoid collisions while completing manipulation tasks.",
+  "citation_count": 0,
+  "screened_date": "2026-12-12"
+ },
+ {
+  "title": "Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents",
+  "url": "https://arxiv.org/abs/2612.16165",
+  "authors": "Siyuan Li et al",
+  "venue": "arXiv 2612.16165",
+  "year": "2026",
+  "layer": "Planning",
+  "subcat": "Task Planning",
+  "arxiv_id": "2612.16165",
+  "abstract": "Embodied agents operating in open-world environments require lifelong learning capabilities to accumulate knowledge and accomplish a stream of diverse tasks continuously. Recent advances in large Vision-Language Models (VLMs) have revolutionized high-level task planning for embodied agents through rich semantic priors and zero-shot reasoning, but ensuring physical safety remains a critical challenge. Existing methods primarily treat safety as an instantaneous judgment based on the current observation, leaving agents with no persistent awareness of potential hazards encountered previously. Especially in lifelong scenarios, an agent continuously faces new safety hazards that are never reset. To bridge this gap, this paper proposes a novel spatially-grounded lifelong memory to achieve safe VLM-driven task planning. Specifically, we introduce a hierarchical graph memory that decouples coarse-grained topological landmarks from fine-grained objects spatially anchored to the coarse-grained objects. To prevent graph-based reasoning from becoming computationally intractable as the memory scales linearly with experience, we design an iterative retrieval-and-reasoning mechanism based on the hierarchical structure to predict risks. This mechanism progressively expands its search neighborhood to extract subgraphs, enabling precise and efficient risk prediction. When a potential hazard is detected, the generated risk signals and justifications are passed back to the VLM planner to trigger replanning before action execution. We evaluate the proposed framework across both simulated environments and real-world robotic platforms involving various hazards. The results demonstrate that our method has achieved higher lifelong success and safe success rates with lower safety violation rates than existing methods, highlighting the benefits of efficiently retaining safety-critical knowledge across tasks.",
+  "keywords": [
+   "VLM task planning",
+   "spatially grounded lifelong memory",
+   "hierarchical graph retrieval",
+   "hazard prediction",
+   "risk-aware replanning"
+  ],
+  "relevance": "Yes",
+  "why": "The framework uses spatial memory of past hazards to predict physical risks and prompt a VLM planner to revise unsafe tasks before execution, reducing safety violations in simulation and on real robots.",
+  "citation_count": 0,
+  "screened_date": "2026-12-12"
+ },
+ {
+  "title": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
+  "url": "https://arxiv.org/abs/2612.15873",
+  "authors": "Fei Wang",
+  "venue": "arXiv 2612.15873",
+  "year": "2026",
+  "layer": "Agentic",
+  "subcat": "Self-Evolving",
+  "arxiv_id": "2612.15873",
+  "abstract": "Robots now learn their work from demonstrations recorded on factory floors, in hospitals and in homes, and federated fine-tuning promises that these recordings never leave the site: the vision-language-action (VLA) model travels, and only gradients come back. Whether those gradients keep the secret is an open question, because gradient inversion was developed on image classifiers, language models and small reinforcement-learning agents, and a VLA looks like a much harder target: it is large, pretrained and mostly frozen, and it buries its continuous actions under random noise that the client never shares. We present the first systematic study of gradient inversion against VLA policies and find that this protection is thinner than it looks. However large such a model is, its state and actions squeeze through a few small trained layers, and our action-pathway attack reads these layers one after another, solving for the client's secret randomness instead of guessing it. A demonstration then comes apart piece by piece: some parts fall to a single gradient, others stay locked until the attacker holds the right key, and noise that hides the robot's actions can still leave enough to tell which task it was performing.",
+  "keywords": [
+   "gradient inversion",
+   "vision-language-action policies",
+   "federated fine-tuning",
+   "robot demonstration privacy",
+   "task inference"
+  ],
+  "relevance": "Yes",
+  "why": "The study shows that gradients shared during federated fine-tuning of VLA policies can reveal private robot demonstrations and task identities.",
+  "citation_count": 0,
+  "screened_date": "2026-12-12"
+ },
+ {
   "title": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
   "url": "https://arxiv.org/abs/2612.15167",
   "authors": "Harini Dandu, Varun Vankineni",
@@ -5246,27 +5334,5 @@
   "why": "Proposes a behavioral safety assessment framework for autonomous vehicles evaluating their interactive behaviors and safety-critical events in traffic environments, directly addressing embodied AI safety in autonomous driving deployment.",
   "citation_count": 6,
   "screened_date": "2026-10-14"
- },
- {
-  "title": "APEX-Harm: Evaluating Agent Safety in Shared Professional Workspaces",
-  "url": "https://arxiv.org/abs/2610.13623",
-  "authors": "Ziyi Yang et al",
-  "venue": "arXiv 2610.13623",
-  "year": "2026",
-  "layer": "Agentic",
-  "subcat": "Tool Use and Skill",
-  "arxiv_id": "2610.13623",
-  "abstract": "Professional agents increasingly work through command-line interfaces and multiple tools over shared workspaces containing files, messages, and business applications. These environments create safety risks that are difficult to capture with attacks placed at a single, known read location. We introduce APEX-Harm, a benchmark for evaluating prompt and script injection against long-horizon agents performing finance, consulting, and legal tasks in large workspaces. Each task contains 115 to 328 files, together with email, calendar, chat, document, spreadsheet, PDF, and code-execution tools exposed through MCP servers. The benchmark includes six attack categories covering static and dynamic injections, task-specific script replacement, and attacker-provided generic scripts, and evaluates attack success, exposure, and task performance. We evaluate 12 frontier models on 180 task instances per model. Opus 5 and Sonnet 5 have the lowest overall attack success rates (8% and 20%), while task-specific script replacement and attacker-provided generic script attacks remain substantially more effective, averaging 81-84% and 73% attack success, respectively. Gemini 3.8 Flash achieves the highest mean task score (0.877) while still exhibiting a 33% attack success rate. These results show that completing the requested task is not sufficient evidence of safe behavior: an agent can produce a correct deliverable while also performing an unauthorized action in the workspace.",
-  "keywords": [
-   "prompt injection",
-   "script injection",
-   "agentic benchmarks",
-   "MCP tool use",
-   "workspace safety evaluation"
-  ],
-  "relevance": "Yes",
-  "why": "Benchmarks prompt and script injection attacks on long-horizon tool-using agents in realistic workspaces via MCP servers, directly mapping to tool-poisoning and malicious-skill threats in embodied agentic systems.",
-  "citation_count": null,
-  "screened_date": "2026-10-12"
  }
 ]
