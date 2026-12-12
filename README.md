@@ -8,7 +8,7 @@
 [![Website](https://img.shields.io/badge/Website-Project%20Page-blue.svg)](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/Papers-559-blue.svg)](#surveyed-papers)
+[![Papers](https://img.shields.io/badge/Papers-596-blue.svg)](#surveyed-papers)
 [![Xiaohongshu](https://img.shields.io/badge/小红书-Daily%205%20Picks-ff2442.svg)](https://www.xiaohongshu.com/user/profile/5d08cc14000000001601cc61)
 [![Screened Papers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fx-zheng16.github.io%2FAwesome-Embodied-AI-Safety%2Fscreening_stats.json&query=%24.totals.harvest&label=Screened&suffix=%20papers&color=e67e22)](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/screened.html)
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/x-zheng16/Awesome-Embodied-AI-Safety/pulls)

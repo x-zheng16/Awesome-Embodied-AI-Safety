@@ -177,6 +177,7 @@ def render_readme(text, papers, groups, cfg, warnings, check=False):
     tax_total = sum(layer_ct[l] for l in TAXONOMY)
 
     text = re.sub(r"We review \*\*\d+\*\* papers", f"We review **{tax_total}** papers", text)
+    text = re.sub(r"badge/Papers-\d+-", f"badge/Papers-{len(papers)}-", text)
 
     for layer in TAXONOMY:
         cnt_cell = f"| {layer_ct[layer]:>6} |"
