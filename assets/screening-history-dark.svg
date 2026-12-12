@@ -1,0 +1,556 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" role="img" aria-labelledby="title description" height="608" viewBox="0 0 800 608">
+  <title id="title">Live Screening history</title>
+  <desc id="description">282,044 papers screened from 2026-06-24 to 2026-12-10. The calendar shows daily counts, with unrecorded days shown as zero. The line shows the running total.</desc>
+  <rect width="100%" height="100%" rx="8" fill="#1e1f22" />
+  <g transform="translate(16 0)" fill="#aaadb5" font-size="11" font-family="system-ui, sans-serif" style="font-variant-numeric:tabular-nums">
+    <text x="0" y="22" font-size="14" font-weight="600" fill="#e8e9eb">Daily screening</text>
+    <g id="calendar" transform="translate(0 32)">
+      <g transform="translate(0 0.000)">
+        <text x="0" y="36.721">Sun</text>
+        <text x="0" y="95.201">Tue</text>
+        <text x="0" y="153.681">Thu</text>
+        <rect x="34.000" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-06-24: 3,804 screened</title>
+        </rect>
+        <text x="34.000" y="12">Jun</text>
+        <rect x="34.000" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-06-25: 0 screened</title>
+        </rect>
+        <rect x="34.000" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-06-26: 0 screened</title>
+        </rect>
+        <rect x="34.000" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-06-27: 1,592 screened</title>
+        </rect>
+        <rect x="63.240" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-06-28: 806 screened</title>
+        </rect>
+        <rect x="63.240" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-06-29: 0 screened</title>
+        </rect>
+        <rect x="63.240" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-06-30: 0 screened</title>
+        </rect>
+        <rect x="63.240" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-01: 0 screened</title>
+        </rect>
+        <text x="63.240" y="12">Jul</text>
+        <rect x="63.240" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-02: 0 screened</title>
+        </rect>
+        <rect x="63.240" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#83b7fd" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-03: 4,998 screened</title>
+        </rect>
+        <rect x="63.240" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-04: 1,756 screened</title>
+        </rect>
+        <rect x="92.480" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-05: 0 screened</title>
+        </rect>
+        <rect x="92.480" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-06: 0 screened</title>
+        </rect>
+        <rect x="92.480" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-07: 2,137 screened</title>
+        </rect>
+        <rect x="92.480" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-08: 2,878 screened</title>
+        </rect>
+        <rect x="92.480" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-09: 3,550 screened</title>
+        </rect>
+        <rect x="92.480" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-10: 2,144 screened</title>
+        </rect>
+        <rect x="92.480" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-11: 1,389 screened</title>
+        </rect>
+        <rect x="121.720" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-12: 689 screened</title>
+        </rect>
+        <rect x="121.720" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-13: 529 screened</title>
+        </rect>
+        <rect x="121.720" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-14: 1,960 screened</title>
+        </rect>
+        <rect x="121.720" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-15: 2,649 screened</title>
+        </rect>
+        <rect x="121.720" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-16: 2,757 screened</title>
+        </rect>
+        <rect x="121.720" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-17: 2,097 screened</title>
+        </rect>
+        <rect x="121.720" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-18: 1,436 screened</title>
+        </rect>
+        <rect x="150.960" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-19: 759 screened</title>
+        </rect>
+        <rect x="150.960" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-20: 607 screened</title>
+        </rect>
+        <rect x="150.960" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-21: 1,982 screened</title>
+        </rect>
+        <rect x="150.960" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-22: 2,721 screened</title>
+        </rect>
+        <rect x="150.960" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-23: 2,796 screened</title>
+        </rect>
+        <rect x="150.960" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-24: 0 screened</title>
+        </rect>
+        <rect x="150.960" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-25: 1,489 screened</title>
+        </rect>
+        <rect x="180.200" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-26: 0 screened</title>
+        </rect>
+        <rect x="180.200" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-27: 0 screened</title>
+        </rect>
+        <rect x="180.200" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-28: 2,096 screened</title>
+        </rect>
+        <rect x="180.200" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-29: 2,885 screened</title>
+        </rect>
+        <rect x="180.200" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-30: 3,005 screened</title>
+        </rect>
+        <rect x="180.200" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-07-31: 2,429 screened</title>
+        </rect>
+        <rect x="180.200" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-01: 1,653 screened</title>
+        </rect>
+        <text x="180.200" y="12">Aug</text>
+        <rect x="209.440" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-02: 906 screened</title>
+        </rect>
+        <rect x="209.440" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-03: 0 screened</title>
+        </rect>
+        <rect x="209.440" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-04: 2,596 screened</title>
+        </rect>
+        <rect x="209.440" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-05: 3,559 screened</title>
+        </rect>
+        <rect x="209.440" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-06: 3,626 screened</title>
+        </rect>
+        <rect x="209.440" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-07: 2,623 screened</title>
+        </rect>
+        <rect x="209.440" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-08: 1,643 screened</title>
+        </rect>
+        <rect x="238.680" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-09: 839 screened</title>
+        </rect>
+        <rect x="238.680" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-10: 760 screened</title>
+        </rect>
+        <rect x="238.680" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-11: 2,629 screened</title>
+        </rect>
+        <rect x="238.680" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-12: 3,462 screened</title>
+        </rect>
+        <rect x="238.680" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-13: 3,442 screened</title>
+        </rect>
+        <rect x="238.680" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-14: 2,424 screened</title>
+        </rect>
+        <rect x="238.680" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-15: 1,554 screened</title>
+        </rect>
+        <rect x="267.920" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-16: 816 screened</title>
+        </rect>
+        <rect x="267.920" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-17: 0 screened</title>
+        </rect>
+        <rect x="267.920" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-18: 2,322 screened</title>
+        </rect>
+        <rect x="267.920" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-19: 3,084 screened</title>
+        </rect>
+        <rect x="267.920" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-20: 0 screened</title>
+        </rect>
+        <rect x="267.920" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-21: 2,172 screened</title>
+        </rect>
+        <rect x="267.920" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-22: 0 screened</title>
+        </rect>
+        <rect x="297.160" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-23: 663 screened</title>
+        </rect>
+        <rect x="297.160" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-24: 0 screened</title>
+        </rect>
+        <rect x="297.160" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-25: 0 screened</title>
+        </rect>
+        <rect x="297.160" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-26: 3,133 screened</title>
+        </rect>
+        <rect x="297.160" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-27: 3,295 screened</title>
+        </rect>
+        <rect x="297.160" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-28: 2,618 screened</title>
+        </rect>
+        <rect x="297.160" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-29: 1,743 screened</title>
+        </rect>
+        <rect x="326.400" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-30: 886 screened</title>
+        </rect>
+        <rect x="326.400" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-08-31: 0 screened</title>
+        </rect>
+        <rect x="326.400" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-01: 0 screened</title>
+        </rect>
+        <text x="326.400" y="12">Sep</text>
+        <rect x="326.400" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-02: 3,904 screened</title>
+        </rect>
+        <rect x="326.400" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-03: 4,020 screened</title>
+        </rect>
+        <rect x="326.400" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-04: 2,763 screened</title>
+        </rect>
+        <rect x="326.400" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-05: 1,684 screened</title>
+        </rect>
+        <rect x="355.640" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-06: 829 screened</title>
+        </rect>
+        <rect x="355.640" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-07: 0 screened</title>
+        </rect>
+        <rect x="355.640" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-08: 766 screened</title>
+        </rect>
+        <rect x="355.640" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-09: 3,124 screened</title>
+        </rect>
+        <rect x="355.640" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-10: 0 screened</title>
+        </rect>
+        <rect x="355.640" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-11: 0 screened</title>
+        </rect>
+        <rect x="355.640" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-12: 0 screened</title>
+        </rect>
+        <rect x="384.880" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-13: 0 screened</title>
+        </rect>
+        <rect x="384.880" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-14: 0 screened</title>
+        </rect>
+        <rect x="384.880" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-15: 2,587 screened</title>
+        </rect>
+        <rect x="384.880" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-16: 3,437 screened</title>
+        </rect>
+        <rect x="384.880" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-17: 3,634 screened</title>
+        </rect>
+        <rect x="384.880" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-18: 0 screened</title>
+        </rect>
+        <rect x="384.880" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-19: 0 screened</title>
+        </rect>
+        <rect x="414.120" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-20: 0 screened</title>
+        </rect>
+        <rect x="414.120" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-21: 0 screened</title>
+        </rect>
+        <rect x="414.120" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-22: 0 screened</title>
+        </rect>
+        <rect x="414.120" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-23: 3,760 screened</title>
+        </rect>
+        <rect x="414.120" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-24: 3,859 screened</title>
+        </rect>
+        <rect x="414.120" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-25: 2,958 screened</title>
+        </rect>
+        <rect x="414.120" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-26: 1,924 screened</title>
+        </rect>
+        <rect x="443.360" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-27: 1,011 screened</title>
+        </rect>
+        <rect x="443.360" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-28: 0 screened</title>
+        </rect>
+        <rect x="443.360" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#83b7fd" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-29: 4,621 screened</title>
+        </rect>
+        <rect x="443.360" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#83b7fd" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-09-30: 6,000 screened</title>
+        </rect>
+        <rect x="443.360" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#83b7fd" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-01: 6,299 screened</title>
+        </rect>
+        <text x="443.360" y="12">Oct</text>
+        <rect x="443.360" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-02: 4,395 screened</title>
+        </rect>
+        <rect x="443.360" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-03: 2,752 screened</title>
+        </rect>
+        <rect x="472.600" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-04: 1,331 screened</title>
+        </rect>
+        <rect x="472.600" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-05: 1,021 screened</title>
+        </rect>
+        <rect x="472.600" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-06: 3,205 screened</title>
+        </rect>
+        <rect x="472.600" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-07: 4,453 screened</title>
+        </rect>
+        <rect x="472.600" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#83b7fd" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-08: 4,609 screened</title>
+        </rect>
+        <rect x="472.600" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-09: 3,605 screened</title>
+        </rect>
+        <rect x="472.600" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-10: 2,357 screened</title>
+        </rect>
+        <rect x="501.840" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-11: 1,182 screened</title>
+        </rect>
+        <rect x="501.840" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-12: 1,008 screened</title>
+        </rect>
+        <rect x="501.840" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-13: 1,012 screened</title>
+        </rect>
+        <rect x="501.840" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-14: 4,435 screened</title>
+        </rect>
+        <rect x="501.840" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#83b7fd" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-15: 4,660 screened</title>
+        </rect>
+        <rect x="501.840" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#83b7fd" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-16: 5,884 screened</title>
+        </rect>
+        <rect x="501.840" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-17: 2,461 screened</title>
+        </rect>
+        <rect x="531.080" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-18: 1,313 screened</title>
+        </rect>
+        <rect x="531.080" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-19: 1,066 screened</title>
+        </rect>
+        <rect x="531.080" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-20: 3,387 screened</title>
+        </rect>
+        <rect x="531.080" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-21: 4,547 screened</title>
+        </rect>
+        <rect x="531.080" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-22: 4,489 screened</title>
+        </rect>
+        <rect x="531.080" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-23: 0 screened</title>
+        </rect>
+        <rect x="531.080" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-24: 2,066 screened</title>
+        </rect>
+        <rect x="560.320" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-25: 0 screened</title>
+        </rect>
+        <rect x="560.320" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-26: 0 screened</title>
+        </rect>
+        <rect x="560.320" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-27: 3,006 screened</title>
+        </rect>
+        <rect x="560.320" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#4886d7" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-28: 4,093 screened</title>
+        </rect>
+        <rect x="560.320" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-29: 3,158 screened</title>
+        </rect>
+        <rect x="560.320" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-30: 2,905 screened</title>
+        </rect>
+        <rect x="560.320" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-10-31: 0 screened</title>
+        </rect>
+        <rect x="589.560" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-01: 0 screened</title>
+        </rect>
+        <text x="589.560" y="12">Nov</text>
+        <rect x="589.560" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-02: 0 screened</title>
+        </rect>
+        <rect x="589.560" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-03: 917 screened</title>
+        </rect>
+        <rect x="589.560" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-04: 137 screened</title>
+        </rect>
+        <rect x="589.560" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-05: 1,169 screened</title>
+        </rect>
+        <rect x="589.560" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-06: 310 screened</title>
+        </rect>
+        <rect x="589.560" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-07: 122 screened</title>
+        </rect>
+        <rect x="618.800" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-08: 3,178 screened</title>
+        </rect>
+        <rect x="618.800" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-09: 0 screened</title>
+        </rect>
+        <rect x="618.800" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-10: 1,039 screened</title>
+        </rect>
+        <rect x="618.800" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-11: 2,459 screened</title>
+        </rect>
+        <rect x="618.800" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-12: 1,092 screened</title>
+        </rect>
+        <rect x="618.800" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-13: 4 screened</title>
+        </rect>
+        <rect x="618.800" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-14: 0 screened</title>
+        </rect>
+        <rect x="648.040" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-15: 0 screened</title>
+        </rect>
+        <rect x="648.040" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-16: 0 screened</title>
+        </rect>
+        <rect x="648.040" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-17: 757 screened</title>
+        </rect>
+        <rect x="648.040" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-18: 2,180 screened</title>
+        </rect>
+        <rect x="648.040" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-19: 1,108 screened</title>
+        </rect>
+        <rect x="648.040" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-20: 1,102 screened</title>
+        </rect>
+        <rect x="648.040" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-21: 1,188 screened</title>
+        </rect>
+        <rect x="677.280" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-22: 0 screened</title>
+        </rect>
+        <rect x="677.280" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-23: 0 screened</title>
+        </rect>
+        <rect x="677.280" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-24: 941 screened</title>
+        </rect>
+        <rect x="677.280" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-25: 2,227 screened</title>
+        </rect>
+        <rect x="677.280" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-26: 1,316 screened</title>
+        </rect>
+        <rect x="677.280" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-27: 1,250 screened</title>
+        </rect>
+        <rect x="677.280" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-28: 2 screened</title>
+        </rect>
+        <rect x="706.520" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-29: 0 screened</title>
+        </rect>
+        <rect x="706.520" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-11-30: 3 screened</title>
+        </rect>
+        <rect x="706.520" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-12-01: 1,938 screened</title>
+        </rect>
+        <text x="706.520" y="12">Dec</text>
+        <rect x="706.520" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-12-02: 2,501 screened</title>
+        </rect>
+        <rect x="706.520" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-12-03: 1,622 screened</title>
+        </rect>
+        <rect x="706.520" y="168.200" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-12-04: 1,221 screened</title>
+        </rect>
+        <rect x="706.520" y="197.440" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-12-05: 1,286 screened</title>
+        </rect>
+        <rect x="735.760" y="22.000" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-12-06: 0 screened</title>
+        </rect>
+        <rect x="735.760" y="51.240" width="21.443" height="21.443" rx="3.899" fill="#25262a" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-12-07: 0 screened</title>
+        </rect>
+        <rect x="735.760" y="80.480" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-12-08: 1,034 screened</title>
+        </rect>
+        <rect x="735.760" y="109.720" width="21.443" height="21.443" rx="3.899" fill="#376cb3" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-12-09: 2,700 screened</title>
+        </rect>
+        <rect x="735.760" y="138.960" width="21.443" height="21.443" rx="3.899" fill="#285891" stroke="#1e1f22" stroke-width="0.500" stroke-opacity="0.180">
+          <title>2026-12-10: 1,273 screened</title>
+        </rect>
+      </g>
+    </g>
+    <g transform="translate(638 266.680)">
+      <text x="0" y="10">Less</text>
+      <rect x="30" y="0" width="11" height="11" rx="2" fill="#285891" />
+      <rect x="46" y="0" width="11" height="11" rx="2" fill="#376cb3" />
+      <rect x="62" y="0" width="11" height="11" rx="2" fill="#4886d7" />
+      <rect x="78" y="0" width="11" height="11" rx="2" fill="#83b7fd" />
+      <text x="97" y="10">More</text>
+    </g>
+    <text x="0" y="302.680" font-size="14" font-weight="600" fill="#e8e9eb">Cumulative screening</text>
+    <g id="cumulative" transform="translate(0 310.680)">
+      <line x1="44" x2="728" y1="234.500" y2="234.500" stroke="#41444b" />
+      <text x="38" y="238.000" text-anchor="end">0</text>
+      <text x="38" y="162.667" text-anchor="end">100k</text>
+      <text x="38" y="87.333" text-anchor="end">200k</text>
+      <text x="38" y="12.000" text-anchor="end">300k</text>
+      <polyline points="46.012,231.134 50.035,231.134 54.059,231.134 58.082,229.935 62.106,229.328 66.129,229.328 70.153,229.328 74.176,229.328 78.200,229.328 82.224,225.563 86.247,224.240 90.271,224.240 94.294,224.240 98.318,222.630 102.341,220.462 106.365,217.788 110.388,216.172 114.412,215.126 118.435,214.607 122.459,214.208 126.482,212.732 130.506,210.736 134.529,208.659 138.553,207.080 142.576,205.998 146.600,205.426 150.624,204.969 154.647,203.476 158.671,201.426 162.694,199.320 166.718,199.320 170.741,198.198 174.765,198.198 178.788,198.198 182.812,196.619 186.835,194.445 190.859,192.182 194.882,190.352 198.906,189.107 202.929,188.424 206.953,188.424 210.976,186.468 215.000,183.787 219.024,181.056 223.047,179.080 227.071,177.842 231.094,177.210 235.118,176.637 239.141,174.657 243.165,172.049 247.188,169.456 251.212,167.630 255.235,166.459 259.259,165.844 263.282,165.844 267.306,164.095 271.329,161.772 275.353,161.772 279.376,160.136 283.400,160.136 287.424,159.636 291.447,159.636 295.471,159.636 299.494,157.276 303.518,154.794 307.541,152.822 311.565,151.508 315.588,150.841 319.612,150.841 323.635,150.841 327.659,147.900 331.682,144.872 335.706,142.790 339.729,141.522 343.753,140.897 347.776,140.897 351.800,140.320 355.824,137.967 359.847,137.967 363.871,137.967 367.894,137.967 371.918,137.967 375.941,137.967 379.965,136.018 383.988,133.428 388.012,130.691 392.035,130.691 396.059,130.691 400.082,130.691 404.106,130.691 408.129,130.691 412.153,127.858 416.176,124.951 420.200,122.723 424.224,121.273 428.247,120.512 432.271,120.512 436.294,117.031 440.318,112.511 444.341,107.765 448.365,104.455 452.388,102.381 456.412,101.379 460.435,100.610 464.459,98.195 468.482,94.840 472.506,91.368 476.529,88.653 480.553,86.877 484.576,85.987 488.600,85.227 492.624,84.465 496.647,81.124 500.671,77.613 504.694,73.181 508.718,71.327 512.741,70.338 516.765,69.535 520.788,66.983 524.812,63.558 528.835,60.176 532.859,60.176 536.882,58.619 540.906,58.619 544.929,58.619 548.953,56.355 552.976,53.272 557.000,50.893 561.024,48.704 565.047,48.704 569.071,48.704 573.094,48.704 577.118,48.013 581.141,47.910 585.165,47.029 589.188,46.796 593.212,46.704 597.235,44.310 601.259,44.310 605.282,43.527 609.306,41.675 613.329,40.852 617.353,40.849 621.376,40.849 625.400,40.849 629.424,40.849 633.447,40.279 637.471,38.637 641.494,37.802 645.518,36.972 649.541,36.077 653.565,36.077 657.588,36.077 661.612,35.368 665.635,33.690 669.659,32.699 673.682,31.757 677.706,31.756 681.729,31.756 685.753,31.753 689.776,30.293 693.800,28.409 697.824,27.187 701.847,26.268 705.871,25.299 709.894,25.299 713.918,25.299 717.941,24.520 721.965,22.486 725.988,21.527" fill="none" stroke="#2378df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="46.012" y="257">Jun 24</text>
+      <text x="725.988" y="257" text-anchor="end">Dec 10 2026</text>
+      <text x="198.906" y="257" text-anchor="middle">Aug</text>
+      <text x="323.635" y="257" text-anchor="middle">Sep</text>
+      <text x="444.341" y="257" text-anchor="middle">Oct</text>
+      <text x="569.071" y="257" text-anchor="middle">Nov</text>
+    </g>
+    <text x="0" y="592.680">282,044 papers screened</text>
+  </g>
+</svg>

@@ -10,7 +10,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Papers](https://img.shields.io/badge/Papers-559-blue.svg)](#surveyed-papers)
 [![Xiaohongshu](https://img.shields.io/badge/小红书-Daily%205%20Picks-ff2442.svg)](https://www.xiaohongshu.com/user/profile/5d08cc14000000001601cc61)
-[![Screened Papers](https://img.shields.io/badge/Screened-Daily%20Feed-e67e22.svg)](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/screened.html)
+[![Screened Papers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fx-zheng16.github.io%2FAwesome-Embodied-AI-Safety%2Fscreening_stats.json&query=%24.totals.harvest&label=Screened&suffix=%20papers&color=e67e22)](https://x-zheng16.github.io/Awesome-Embodied-AI-Safety/screened.html)
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/x-zheng16/Awesome-Embodied-AI-Safety/pulls)
 [![GitHub stars](https://img.shields.io/github/stars/x-zheng16/Awesome-Embodied-AI-Safety?style=social)](https://github.com/x-zheng16/Awesome-Embodied-AI-Safety)
 
@@ -69,6 +69,16 @@
 
 </div>
 
+## Live Screening
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screening-history-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/screening-history.svg" />
+  <img alt="Daily screened papers as a calendar heatmap and cumulative count over time" src="assets/screening-history.svg" width="800" />
+</picture>
+
+[View daily counts (JSON)](docs/screening_stats.json)
+
 ## 🔥 News
 
 <!-- NEWS:START -->
@@ -97,6 +107,7 @@
 
 ## Table of Contents
 
+- [Live Screening](#live-screening)
 - [News](#-news)
 - [Overview](#overview)
 - [Surveyed Papers](#surveyed-papers) -- Perception, Cognition, Planning, Action & Interaction, Agentic
@@ -902,6 +913,12 @@ Contributions are welcome and encouraged! If you find relevant papers missing fr
 - **Suggest a category**: If a paper does not fit existing subcategories, propose a new one in your PR description.
 
 Please follow the existing format: `[Paper Title](Google Scholar link). Authors. *Venue*, Year.`
+
+### Screening chart layout
+
+`docs/screening_stats.json` feeds the chart in `assets/`. After updating the stats, regenerate both themes with `python3 tools/gen_screening_chart.py --stats docs/screening_stats.json --out-dir assets`.
+
+`.submit-scenarios` lists the checks run by `python3 tools/check_screening_chart.py`.
 
 ## Citation
 
