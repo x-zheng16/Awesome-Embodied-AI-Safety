@@ -840,7 +840,7 @@ We review **562** papers across five capability layers of embodied AI. The taxon
 
 ## Other Related Works
 
-34 cited works beyond the five-layer attack and defense taxonomy, grouped by type.
+35 cited works beyond the five-layer attack and defense taxonomy, grouped by type.
 
 <details open>
 <summary><b>Surveys & Reviews</b> (14)</summary>
