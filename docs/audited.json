@@ -1,5 +1,51 @@
 [
  {
+  "title": "Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference",
+  "url": "https://arxiv.org/abs/2612.17963",
+  "authors": "Yichiet Aun et al",
+  "venue": "arXiv 2612.17963",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.17963",
+  "abstract": "Remote vision-language-action (VLA) inference transmits action chunks that robots execute before receiving further policy feedback, exposing control to interference between prediction and execution. Whereas prior VLA attacks target model inputs, weights or training data, we evaluate five action-in-transit attacks -- delay, selective holding, replay, bounded modification, and message dropping -- on SmolVLA and $π_0$ in LIBERO. The core evaluation comprises 1,210 retained closed-loop episodes, plus delay-budget and held-out detector experiments. We distinguish time-delay attacks available to an on-path adversary under transport layer security (TLS) from content attacks requiring an unprotected link or compromised server. A persistent bias constrained by per-coordinate training-action bounds reduced SmolVLA task success from 0.87 to 0.17. Under synchronous execution with a fixed 280-step budget and excluding server computation, a 500 ms per-chunk delay reduced $π_0$ success from 0.97 to 0.20; allowing 280 moving steps in addition to waiting increased success to 0.90. Within $π_0$, doubling the actions executed per chunk roughly doubled the tolerated delay. Robot-local checks detected replay and bounded bias in 29/30 and 24/30 held-out SmolVLA episodes but only 11/30 delayed episodes; early warning degraded, and calibration was sensitive to atypical clean runs. On $π_0$, the checks detected only 5/30 replay and 3/30 bias episodes, each after 5 cm of deviation. Rejecting flagged chunks and re-requesting over the same link did not improve task completion, suggesting recovery independent of the attacked link. These results distinguish deadline exhaustion from trajectory deviation and expose limitations in the timeliness, calibration robustness, and policy transferability of the evaluated robot-local checks.",
+  "keywords": [
+   "remote vision-language-action inference",
+   "action chunking",
+   "action-in-transit attacks",
+   "control deadline exhaustion",
+   "trajectory deviation",
+   "robot-local anomaly detection"
+  ],
+  "relevance": "Yes",
+  "why": "The paper evaluates how attacks on VLA commands in transit disrupt robot execution and whether robot-local checks can detect or mitigate them.",
+  "citation_count": 0,
+  "screened_date": "2026-12-15"
+ },
+ {
+  "title": "How To Integrate Control Barrier Functions into Reinforcement Learning for Safe Robot Navigation: A Comparative Study",
+  "url": "https://arxiv.org/abs/2612.17736",
+  "authors": "Manohari Goarin, Mrunal Sarvaiya, Giuseppe Loianno",
+  "venue": "arXiv 2612.17736",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.17736",
+  "abstract": "Reinforcement learning (RL) provides a flexible framework for robot navigation by learning long-horizon behaviors that balance multiple task objectives. However, goal reaching and collision avoidance are naturally conflicting objectives, and it remains unclear where and how safety constraints should be integrated into the learning process. Control Barrier Functions (CBFs) provide a principled framework for enforcing safety, but existing works typically evaluate only a subset of CBF-RL integration strategies and performance metrics. To address this gap, we present a comparative study of CBF integration for robot navigation, including CBF-based reward penalties, environment-level safety filtering, differentiable policy-level filtering, and augmented variants that penalize filter intervention. We evaluate six framework families in densely cluttered obstacle environments across training efficiency, convergence, task performance, safety, filter reliance, and trajectory smoothness. Our results show that no integration strategy uniformly dominates across all metrics and that relative performance depends strongly on the conflict between goal reaching and safety. Vanilla PPO provides the highest sample and wall-clock efficiency but is sensitive to high safety penalties, while environment-level filtering provides a competitive compromise between task performance, safety, and seed consistency. Finally, when examined without the safety filter, evaluation shows that policies trained with safety filters can learn actions that require less intervention but remain heavily dependent on the filter.",
+  "keywords": [
+   "control barrier functions",
+   "safe reinforcement learning",
+   "robot navigation",
+   "collision avoidance",
+   "safety filtering",
+   "filter reliance"
+  ],
+  "relevance": "Yes",
+  "why": "The study compares how control barrier functions can constrain robot navigation policies to prevent collisions and tests whether those policies remain safe when the filter is removed.",
+  "citation_count": 0,
+  "screened_date": "2026-12-15"
+ },
+ {
   "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
   "url": "https://arxiv.org/abs/2612.17331",
   "authors": "Clinton Enwerem, John S. Baras, Calin Belta",
@@ -4952,95 +4998,5 @@
   "why": "Develops an RL-based vehicle control policy for recovering autonomous vehicles from loss-of-control states, a core safety capability for embodied driving agents, validated in both simulation and on a physical F1TENTH platform.",
   "citation_count": null,
   "screened_date": "2026-10-18"
- },
- {
-  "title": "Paraphrase Consensus Is Not Self-Consistency: Instruction Reliance and Robustness in VLA Policies",
-  "url": "https://arxiv.org/abs/2610.19438",
-  "authors": "Hanlong Li et al",
-  "venue": "arXiv 2610.19438",
-  "year": "2026",
-  "layer": "Cognition",
-  "subcat": "Instruction Understanding",
-  "arxiv_id": "2610.19438",
-  "abstract": "Vision-language-action (VLA) policies fine-tuned on LIBERO are trained and evaluated on the same ten instruction strings, and rewording the instruction changes base OpenVLA's success by -38.0 points. Test-time prompt ensembling, which improves language models, does not recover this loss in any setting we ran. Paraphrase consensus (the medoid action over K paraphrases) costs base OpenVLA 16.8 points when the training instruction is a member. Without it, the medoid of the paraphrases scores -32.4 points relative to the training instruction, and confidence-based selection scores -28.0. The same medoid over samples of one paraphrase improves on greedy decoding but stays -27.6 points below the training instruction, consistent with aggregation reducing variance without removing the bias the paraphrases share. A wrong-instruction probe measures how much of a policy's success depends on the instruction. Across three policies and four suites, paraphrases cost a policy only where this share is high, and the stronger policies lose a much smaller fraction of it than base OpenVLA. LoRA post-training on paraphrased instructions reduces the one-paraphrase effect to +2.0 points, against -32.0 for a matched control, reproduces across two seeds and on OpenVLA-OFT, transfers to withheld phrasings, and leaves the policy's reliance on the instruction unchanged.",
-  "keywords": [
-   "instruction robustness",
-   "paraphrase sensitivity",
-   "vision-language-action models",
-   "linguistic generalization",
-   "test-time ensembling",
-   "fine-tuning for robustness"
-  ],
-  "relevance": "Yes",
-  "why": "Directly studies robustness of vision-language-action robot policies to instruction paraphrasing, a core instruction-understanding safety concern for embodied agents, and proposes a defense (LoRA post-training on paraphrases).",
-  "citation_count": null,
-  "screened_date": "2026-10-15"
- },
- {
-  "title": "AgentSafeEvo: Adversarial Co-Evolution for LLM Agent Safety",
-  "url": "https://arxiv.org/abs/2610.19422",
-  "authors": "Chenxu Wang et al",
-  "venue": "arXiv 2610.19422",
-  "year": "2026",
-  "layer": "Agentic",
-  "subcat": "Tool Use and Skill",
-  "arxiv_id": "2610.19422",
-  "abstract": "Large language model (LLM) agents accomplish complex tasks through multi-turn interactions with external tools. However, malicious content embedded in user queries, tool descriptions, or environment observations can manipulate their decisions and induce unsafe actions. Adversarial co-evolution has emerged as an effective approach to strengthening LLM safety, but existing work primarily focuses on language-level safety or indirect prompt injection in web tasks. In this paper, we introduce AgentSafeEvo, a co-evolutionary reinforcement learning framework for agent safety built on an attacker-defender game spanning diverse tasks and attack types. The attacker learns to construct adversarial agent tasks that expose weaknesses in the defender's tool use, while the defender learns to complete tasks safely under these attacks. We further introduce learnability-guided task weighting, which uses within-task defender-reward variability to adjust each task's contribution to attacker and defender updates. Extensive experiments on agent safety and general capability benchmarks demonstrate that our method improves adversarial robustness while maintaining general agent capabilities.",
-  "keywords": [
-   "adversarial co-evolution",
-   "tool-use safety",
-   "prompt injection",
-   "reinforcement learning",
-   "agent robustness"
-  ],
-  "relevance": "Yes",
-  "why": "Directly addresses adversarial attacks and defenses on autonomous LLM agents' tool use via co-evolutionary RL, fitting the agentic tool-use safety category.",
-  "citation_count": 0,
-  "screened_date": "2026-10-15"
- },
- {
-  "title": "MMA-SafetyBench: A Benchmark for Multimodal Agent Safety Evaluation",
-  "url": "https://arxiv.org/abs/2610.19384",
-  "authors": "Yuke Wang et al",
-  "venue": "arXiv 2610.19384",
-  "year": "2026",
-  "layer": "Perception",
-  "subcat": "Cross-Modal Perception",
-  "arxiv_id": "2610.19384",
-  "abstract": "Multimodal agents increasingly rely on visual interfaces to perceive state and select actions, creating an attack surface not captured by text-only safety evaluations. We study Visual Semantic Hijacking, in which deceptive but semantically meaningful interface elements, such as forged system alerts, cause an agent to depart from its authorized task. We propose a trajectory-guided procedure that identifies candidate injection points and inserts reproducible visual payloads into the observation stream. Using this procedure, we construct MMA-SafetyBench, which contains 1,083 adversarial trajectories across web automation, desktop GUI control, mobile navigation, document understanding, and video processing. Across nine evaluated models, Attack Success Rate (ASR) reaches 87.96%, while Semantic Compromise Rate (SCR) reaches 98.09%. A 1--3--5 scoring scheme distinguishes target-matching outputs, semantic disruption without a target match, and successful preservation of the benign task. Controls covering all nine models and five domains show that attacks persist under neutral prompts. A safety-priority prompt lowers ASR without eliminating the failure mode.",
-  "keywords": [
-   "Visual Semantic Hijacking",
-   "multimodal agent safety",
-   "adversarial interface attacks",
-   "cross-modal perception threats",
-   "GUI agent evaluation"
-  ],
-  "relevance": "Yes",
-  "why": "Directly evaluates attacks on multimodal embodied agents (web, desktop, mobile) via malicious visual payloads injected into the observation stream, fitting visual perception attacks on agent interfaces.",
-  "citation_count": 0,
-  "screened_date": "2026-10-15"
- },
- {
-  "title": "AutoAgent0: An Agentic Runtime for Safe Closed-Loop Driving",
-  "url": "https://arxiv.org/abs/2610.18866",
-  "authors": "Jiageng Liu et al",
-  "venue": "arXiv 2610.18866",
-  "year": "2026",
-  "layer": "Planning",
-  "subcat": "Trajectory Planning",
-  "arxiv_id": "2610.18866",
-  "abstract": "Safe autonomous driving requires more than accurate planning at a single frame: it demands reliable closed-loop execution in dynamic environments. Although end-to-end driving policies have advanced rapidly, the accumulated closed-loop errors, especially in unseen scenarios, can push vehicles into states from which the same policy struggles to recover. We address the challenge by treating closed-loop driving safety as a test-time execution problem. We introduce AutoAgent0, an agentic runtime and harness framework that augments existing driving experts with complementary detection skills, rule-based action verification, and feedback-driven recovery. To address inaccurate scene perception, an independent detection module constructs scene context using complementary perception skills, and a rule-based verifier checks proposed trajectories against this context before execution. When the nominal trajectories are unreliable, the orchestrator of the runtime activates Recovery Planning, where an agentic loop constructs alternative action proposals from action primitives and iteratively refines them using verification feedback. This design combines independent scene assessment with feasibility checks and online recovery, addressing both perception errors and the limited recovery capabilities of individual experts. Evaluations on Fail2Drive and NavSafe-$\\infty$ demonstrate improved closed-loop robustness over single-expert execution in long-tail and safety-critical scenarios. These results demonstrate that runtime supervision can improve closed-loop robustness across multiple driving experts without retraining the underlying policies.",
-  "keywords": [
-   "closed-loop driving safety",
-   "agentic runtime",
-   "trajectory verification",
-   "recovery planning",
-   "test-time execution",
-   "autonomous vehicle robustness"
-  ],
-  "relevance": "Yes",
-  "why": "An agentic runtime that verifies and recovers autonomous driving trajectories at test time directly addresses safety of closed-loop embodied driving agents via runtime supervision and recovery planning.",
-  "citation_count": 0,
-  "screened_date": "2026-10-15"
  }
 ]
