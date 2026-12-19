@@ -840,7 +840,7 @@ We review **562** papers across five capability layers of embodied AI. The taxon
 
 ## Other Related Works
 
-34 cited works beyond the five-layer attack and defense taxonomy, grouped by type.
+35 cited works beyond the five-layer attack and defense taxonomy, grouped by type.
 
 <details open>
 <summary><b>Surveys & Reviews</b> (14)</summary>
@@ -862,10 +862,11 @@ We review **562** papers across five capability layers of embodied AI. The taxon
 </details>
 
 <details open>
-<summary><b>Benchmarks & Datasets</b> (2)</summary>
+<summary><b>Benchmarks & Datasets</b> (3)</summary>
 
 - [Vision-and-Language Navigation: Interpreting Visually-Grounded Navigation Instructions in Real Environments](https://scholar.google.com/scholar?q=Vision-and-Language+Navigation%3A+Interpreting+Visually-Grounded+Navigation+Instructions+in+Real+Environments). Anderson et al. *In CVPR*, 2018.
 - [VizWiz Grand Challenge: Answering Visual Questions from Blind People](https://scholar.google.com/scholar?q=VizWiz+Grand+Challenge%3A+Answering+Visual+Questions+from+Blind+People). Gurari et al. *In CVPR*, 2018.
+- [The Machine Record: a sourced register of incidents involving commercial robots and autonomous vehicles, followed from first report to legal or regulatory outcome](https://scholar.google.com/scholar?q=The+Machine+Record%3A+a+sourced+register+of+incidents+involving+commercial+robots+and+autonomous+vehicles%2C+followed+from+first+report+to+legal+or+regulatory+outcome). Zolotukhin. *Zenodo preprint*, 2026.
 </details>
 
 <details open>
