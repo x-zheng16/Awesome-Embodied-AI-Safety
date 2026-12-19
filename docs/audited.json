@@ -1,5 +1,94 @@
 [
  {
+  "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+  "url": "https://arxiv.org/abs/2612.29367",
+  "authors": "Shuhong Zheng et al",
+  "venue": "arXiv 2612.29367",
+  "year": "2026",
+  "layer": "Cognition",
+  "subcat": "World Model",
+  "arxiv_id": "2612.29367",
+  "abstract": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training data. We then combine the simulated unsafe videos with real safe videos to train the final model for controllable generation of safe and unsafe futures. Beyond simulating hazardous scenarios, DangerWorld provides a framework for evaluating and improving the safety of driving policies. Using our generated safety-critical driving videos, we curate an open-loop safety benchmark for evaluating the safety of driving policies, and derive a safety-critical training set with ego vehicle's recovery trajectories for policy fine-tuning. Comprehensive experiments demonstrate that fine-tuning on our curated safety-critical data substantially improves the safety of existing driving policies across both open-loop and closed-loop evaluation benchmarks, including a nearly 80% reduction in unsafe driving behaviors. Our project website is available at https://zsh2000.github.io/dangerworld/.",
+  "keywords": [
+   "autonomous driving",
+   "safety-conditioned world models",
+   "hazardous scenario generation",
+   "open-loop safety benchmarking",
+   "recovery trajectory fine-tuning"
+  ],
+  "relevance": "Yes",
+  "why": "DangerWorld addresses driving world models’ bias toward safe futures by generating hazardous scenarios for evaluating and improving autonomous driving policies.",
+  "citation_count": 0,
+  "screened_date": "2026-12-19"
+ },
+ {
+  "title": "One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses",
+  "url": "https://arxiv.org/abs/2612.28459",
+  "authors": "Jonathan Brokman, Sindhu Padakandla, Roman Vainshtein",
+  "venue": "arXiv 2612.28459",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.28459",
+  "abstract": "Vision-language-action (VLA) policies are vulnerable to adversarial patches, pixel perturbations, malicious instructions, and backdoor triggers. Attacks arising mid-execution are particularly dangerous, as they can induce irreversible physical damage. Existing defences face a trade-off: out-of-distribution (OOD) detectors can identify unseen threats, while supervised detectors recognise known attacks but require labelled data, maintenance, and deployment delays. We propose a unified detection framework operating in the policy's internal activation space, enabling immediate adaptation to newly observed attacks without training separate classifiers. Our few-shot approach builds on a mechanistic observation: within an OOD-sensitive subspace, activations exhibit largely random directions during clean execution, whereas attack onset induces directions that are consistent across episodes and tasks. The main result is a highly efficient OOD $\\rightarrow$ few-shot supervision detector. For practical use we propose to exploit this by dynamically identifying and storing attack-induced directions in a reusable bank, constructed from verified alerts without hand-labelled training data. Evaluations across VLA policies and attack types show that this bank substantially improves detection over the initial OOD baseline, achieving detection rates of 82--97\\%, while maintaining zero execution lag.",
+  "keywords": [
+   "vision-language-action policies",
+   "runtime adversarial input detection",
+   "out-of-distribution detection",
+   "few-shot adaptation",
+   "activation-space attack signatures"
+  ],
+  "relevance": "Yes",
+  "why": "The defense monitors a robot’s VLA policy during execution to detect adversarial inputs and backdoor triggers that could cause unsafe physical actions.",
+  "citation_count": 0,
+  "screened_date": "2026-12-19"
+ },
+ {
+  "title": "Counterfactual Value-Guided Adversarial Training in Self-Play for Robust Autonomous Driving",
+  "url": "https://arxiv.org/abs/2612.28405",
+  "authors": "Daniel Jost et al",
+  "venue": "arXiv 2612.28405",
+  "year": "2026",
+  "layer": "Planning",
+  "subcat": "Multi-Agent Planning",
+  "arxiv_id": "2612.28405",
+  "abstract": "Driving policies trained in self-play can converge to behaviors that rely on overly cooperative patterns, causing them to fail in real-world testing, where surrounding agents are not controllable and move differently. We show that this effect is even more accentuated under comfort-constrained dynamics, as it rules out infeasible short-term evasive maneuvers. Adversarial training offers a direct mitigation, but rewarding an opponent for the protagonist's failures encourages overly aggressive behaviors, such as trivial crashing, which makes the protagonist overly conservative. We introduce Counterfactual Value-Guided Adversarial Training (CoVa), which rewards a co-trained driving adversary for the attributed drop in the protagonist's predicted return, while penalizing the adversary for actual collisions. We obtain an attributable learning signal by masking only the adversary from the protagonist's observation and comparing the critic's predictions with and without it. The resulting counterfactual value guidance is dense, pair-specific, and requires neither a differentiable simulator nor a privileged expert. An exploration reward additionally drives the adversary to force the protagonist into novel states with inaccurate value estimates. This expands the set of challenging scenarios, ensuring the adversary discovers a wide diversity of protagonist weaknesses. On held-out high-interaction WOMD scenes, CoVa cuts the at-fault collision rate of a comfort-constrained policy under IDM traffic from 34.5% to 9.5% while improving goal reaching, and it transfers to non-reactive log replay, unseen learned behaviors, and the interPlan long-tail benchmark. It also improves policies with unconstrained classic dynamics.",
+  "keywords": [
+   "multi-agent planning",
+   "adversarial self-play",
+   "counterfactual value attribution",
+   "comfort-constrained autonomous driving",
+   "robustness to noncooperative traffic"
+  ],
+  "relevance": "Yes",
+  "why": "CoVa trains an autonomous driving policy against adversarial traffic agents to reduce reliance on cooperation and prevent at-fault collisions when other drivers behave unexpectedly.",
+  "citation_count": 0,
+  "screened_date": "2026-12-19"
+ },
+ {
+  "title": "Benchmarking Deep Reinforcement Learning With Runtime Safety Monitoring for Cartesian Path Tracking of Free-Floating Space Robot Manipulators",
+  "url": "https://arxiv.org/abs/2612.27559",
+  "authors": "Patrick S. Ermisch, Eric Guiffo Kaigom",
+  "venue": "arXiv 2612.27559",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.27559",
+  "abstract": "The base reaction of free-floating space robots (FFSRs) complicates Cartesian path tracking of their end-effector. On-orbit data are scarce, making simulation-based control policy training through interaction and task-specific rewards attractive. This work benchmarks six deep reinforcement learning algorithms (TRPO, TD3, SAC, PPO, PG, and DDPG) for planar Cartesian path tracking of an FFSR in a physics-based Simulink/Simscape environment with runtime safety monitoring. Each configuration is trained with ten seeds. Success rate and performance of successful runs are evaluated separately with unified metrics. With default hyperparameters, only TRPO completes all ten runs without a safety abort caused by a monitored collision or joint-limit violation, whereas other agents terminate 40% to 80% of their evaluation episodes. Even in their successful runs, SAC, DDPG, and TD3 track the path with a significantly larger error than TRPO. A tuned PPO configuration also completes all runs and reaches the lowest mean squared tracking error (0.0041 compared with 0.0145 for TRPO) in less training time, but this difference is not statistically significant. On a piecewise-linear path, its tracking error is again lower than that of TRPO, but not significantly after a multiple-comparison correction. Both agents complete all runs under observation noise, reduced torque limits, an external joint torque, and masses, inertias, and joint damping uniformly increased by 50%. All results are simulation-based under controlled assumptions and do not establish operational readiness. The safety component comprises runtime monitors for selected properties and a formal check of torque saturation, but is not a formal proof of closed-loop safety.",
+  "keywords": [
+   "free-floating space manipulators",
+   "Cartesian path tracking",
+   "deep reinforcement learning",
+   "runtime safety monitoring",
+   "collision and joint-limit violations",
+   "robustness evaluation"
+  ],
+  "relevance": "Yes",
+  "why": "The study benchmarks learned robot control policies in simulation using runtime monitors that abort path tracking when a collision or joint-limit violation occurs.",
+  "citation_count": 1,
+  "screened_date": "2026-12-19"
+ },
+ {
   "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
   "url": "https://arxiv.org/abs/2612.27056",
   "authors": "Milan Ganai et al",
