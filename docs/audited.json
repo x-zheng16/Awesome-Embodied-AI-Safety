@@ -1,5 +1,74 @@
 [
  {
+  "title": "Beyond Physical Harm: Towards a Conceptual Framework for Holistic Safety for Robots in Dementia Care",
+  "url": "https://arxiv.org/abs/2612.30069",
+  "authors": "Theron Boozer et al",
+  "venue": "arXiv 2612.30069",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Human-Agent Interaction",
+  "arxiv_id": "2612.30069",
+  "abstract": "Robots are increasingly proposed to support people living with dementia. However, safety in human-robot interaction (HRI) is still largely defined as the prevention of physical harm. For a robot embedded in the daily life of a person with dementia, this definition is insufficient: harms can be psychological, relational, or informational, can accumulate over time, and may go unrecognized or unreported. This paper presents the first stage of a staged development and validation process: a conceptual framework for holistic safety in robot-assisted dementia care, where \"holistic'' denotes a whole-person orientation rather than exhaustive coverage. Synthesized from a targeted review of dementia-care and robotics literature and refined with dementia-care experts, the framework comprises eleven safety domains, three hazard structures, and three time horizons. It translates person-centered care principles into hazards, design controls, and candidate indicators for hazard identification and design review. It is not yet a validated evaluation instrument. We outline the next stages, which involve people living with dementia and caregivers directly, and invite the HRI community to critique and extend the framework.",
+  "keywords": [
+   "holistic safety framework",
+   "human-robot interaction",
+   "dementia care robots",
+   "hazard identification",
+   "psychosocial harms",
+   "person-centered care"
+  ],
+  "relevance": "Yes",
+  "why": "The paper develops a hazard-identification and design-control framework for non-physical (psychological, relational, informational) harms of robots embedded in human daily life, which directly addresses HRI safety in embodied agents, though it focuses on care-context risks rather than adversarial attacks.",
+  "citation_count": 0,
+  "screened_date": "2026-12-22"
+ },
+ {
+  "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+  "url": "https://arxiv.org/abs/2612.29963",
+  "authors": "Daichi Zhang et al",
+  "venue": "arXiv 2612.29963",
+  "year": "2026",
+  "layer": "Cognition",
+  "subcat": "Instruction Understanding",
+  "arxiv_id": "2612.29963",
+  "abstract": "Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal environments affect the safety of embodied LVLMs, particularly when seemingly benign environmental cues combine to convey malicious intent. To bridge this gap, we propose a black-box, generalizable, and easily deployable jailbreak method termed CoEnv, a new compositional environment injection attack that writes decomposed malicious queries in the environment to compromise embodied LVLMs. Specifically, three vulnerabilities are exploited to achieve our attack across perception, cognition, and action stages: (i) multimodal perception confusion, (ii) structure-biased cognition, and (iii) imbalanced action safety alignment. Furthermore, we construct SafeEnvBench, a new benchmark to evaluate embodied LVLMs' safety across diverse multimodal environments, with human-curated, high-quality samples. Based on our benchmark, extensive experiments, including both simulator and physical world scenarios, demonstrate the effectiveness and superiority of our proposed attack against state-of-the-art competitors. Our code and benchmark are available at https://github.com/Daisy-Zhang/CoEnv.",
+  "keywords": [
+   "jailbreak attacks",
+   "compositional environment injection",
+   "LVLM-based embodied agents",
+   "multimodal perception attacks",
+   "embodied agent safety benchmark",
+   "cross-stage safety alignment"
+  ],
+  "relevance": "Yes",
+  "why": "This paper proposes a black-box jailbreak attack on embodied LVLM agents via decomposed malicious environmental cues spanning perception, cognition, and action, plus a safety benchmark (SafeEnvBench), making it directly relevant as an instruction-understanding-level jailbreak on embodied VLM/LLM planners.",
+  "citation_count": 0,
+  "screened_date": "2026-12-22"
+ },
+ {
+  "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
+  "url": "https://arxiv.org/abs/2612.29683",
+  "authors": "Fozle Rabbi Shafi et al",
+  "venue": "arXiv 2612.29683",
+  "year": "2026",
+  "layer": "Agentic",
+  "subcat": "Tool Use and Skill",
+  "arxiv_id": "2612.29683",
+  "abstract": "The shift from the standalone use of Large Language Models (LLMs) and Vision-Language Models (VLMs) to agentic deployment, in which models invoke tools and act on external information, introduces new attack surfaces. In agentic systems, tool invocation serves as a primary mechanism for performing actions. Since tool selection depends on the agent's interpretation of contextual information, manipulating this information can induce contextually inappropriate tool invocations (tool hijacking). In agentic autonomous driving, untrusted environmental information (e.g., text on roadside displays) can manipulate driving agents into invoking safety-critical tools. In this work, we investigate tool hijacking in autonomous driving through indirect prompt injection, whereby adversarial environmental information induces contextually unjustified driving actions. To facilitate our investigation, we introduce DriveInject, a benchmark comprising 5,988 cases spanning 7 driving actions. In DriveInject, we pair adversarial messages with genuine counterparts to jointly assess security and operational utility. Using our benchmark, we evaluate the effectiveness of tool hijacking in autonomous driving with eight language models in the textual setting, with further evaluation of selected models in visual and closed-loop settings. Our results reveal susceptibility to tool hijacking across all eight models, with textual attack success rates of 12.8-33.9% among the five models evaluated on the full benchmark. In closed-loop experiments in CARLA, 49-55% of episodes with tool hijacking result in targeted driving actions. Our two proposed mitigation techniques, reasoning-based mitigation and adapter-based fine-tuning, improve security in textual cases. However, persistent vulnerabilities in closed-loop driving highlight the need for system-level safeguards beyond agent-level mitigations.",
+  "keywords": [
+   "tool hijacking",
+   "indirect prompt injection",
+   "agentic autonomous driving",
+   "security benchmark",
+   "closed-loop evaluation",
+   "mitigation techniques"
+  ],
+  "relevance": "Yes",
+  "why": "This paper analyzes and benchmarks attacks (DriveInject) that hijack safety-critical tool invocations in agentic autonomous driving systems via indirect prompt injection, plus mitigations, directly matching the Tool Use and Skill subcategory of embodied AI safety.",
+  "citation_count": 0,
+  "screened_date": "2026-12-22"
+ },
+ {
   "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
   "url": "https://arxiv.org/abs/2612.29367",
   "authors": "Shuhong Zheng et al",
@@ -5189,51 +5258,5 @@
   "why": "Directly evaluates robustness and failure modes (fault injection) of LLM-driven embodied manipulation planners, isolating planner-output corruption as the key vulnerability in the planning stack.",
   "citation_count": 0,
   "screened_date": "2026-10-24"
- },
- {
-  "title": "Object- and Task-Aware Active Perception for Safe Navigation of Mobile Manipulators in Semi-Static Environments",
-  "url": "https://arxiv.org/abs/2610.29964",
-  "authors": "Jingxing Qian et al",
-  "venue": "arXiv 2610.29964",
-  "year": "2026",
-  "layer": "Perception",
-  "subcat": "Visual Perception",
-  "arxiv_id": "2610.29964",
-  "abstract": "Mobile manipulators must navigate safely in cluttered, partially unknown environments across logistics, manufacturing, and service applications. Semi-static changes between robot visits can lead to outdated scene knowledge and increased collision risk. We propose an active perception framework that enables a high degree-of-freedom (DoF) mobile manipulator to inspect uncertain or safety-critical regions with its hand camera during navigation. A probabilistic, object- and task-aware next-best-view (NBV) formulation prioritizes observations near the desired path and around uncertain or potentially changing objects. The perception objective is integrated into hierarchical-task model predictive control (HTMPC), exploiting kinematic redundancy for viewpoint adjustment while preserving the higher priority of base-trajectory tracking. The system unifies navigation, map maintenance, and active perception in a closed loop. Real-world tests show improved map consistency, reduced task-dependent map entropy, and lower navigation risk than passive or non-task-aware baselines. Additional simulation and real-world sequences demonstrate responses to controlled semi-static scene changes.",
-  "keywords": [
-   "active perception",
-   "next-best-view",
-   "mobile manipulator safety",
-   "semi-static environments",
-   "hierarchical MPC",
-   "map uncertainty"
-  ],
-  "relevance": "Yes",
-  "why": "Proposes an active-perception NBV framework integrated into MPC that lets a mobile manipulator inspect uncertain regions to reduce collision risk, directly addressing safe visual perception for embodied navigation.",
-  "citation_count": null,
-  "screened_date": "2026-10-22"
- },
- {
-  "title": "SLoSa: Small, Low-Power, and Safe Foundation Models for Robotic Task Planning",
-  "url": "https://arxiv.org/abs/2610.28955",
-  "authors": "Weizhe Xu et al",
-  "venue": "arXiv 2610.28955",
-  "year": "2026",
-  "layer": "Planning",
-  "subcat": "Task Planning",
-  "arxiv_id": "2610.28955",
-  "abstract": "Safe robotic task planning requires planners that can reliably achieve task goals while satisfying safety constraints. Classical planners search over explicit symbolic task representations and can provide formal guarantees with respect to encoded safety constraints, but require rigid input formats. Their computational cost also increases rapidly with the search space. In contrast, large language models (LLMs) offer flexible task interfaces and strong generalization capabilities, but they are large, power-hungry, and pre-trained with little robot-specific safety data and knowledge. Thus, they can be difficult to deploy locally on robotic systems with limited resources. To address these limitations, we present SLoSa, a neuro-symbolic compression and fine-tuning framework for training foundation-model-based robotic task planners with Small size, Low power demand, and Safety awareness. The framework first constructs a safety-aware dataset using classical planners, an advanced teacher LLM, and formal verifiers, followed by two training stages: supervised fine-tuning and reinforcement learning (RL) fine-tuning guided by a verification-based reward machine to enforce safety alignment. We evaluate SLoSa across four Planning Domain Definition Language (PDDL) domains, two household simulation environments, local edge platforms, and a desktop robotic arm. Across the PDDL tasks, verifier-guided post-training raises the success rate of compact 4B-14B planners to 70.5-76.0%, while INT4 deployment on a Jetson Orin requires 17.85-26.41 W of average power. Results in household simulators and on the physical robot further demonstrate the applicability of SLoSa across diverse robotic task settings.",
-  "keywords": [
-   "neuro-symbolic task planning",
-   "formal verification",
-   "LLM distillation",
-   "verification-based RL fine-tuning",
-   "edge deployment",
-   "safety-aware post-training"
-  ],
-  "relevance": "Yes",
-  "why": "Presents a framework for training small, safety-aware LLM-based robotic task planners using formal verifiers and RL fine-tuning, directly addressing safe task planning for embodied robots.",
-  "citation_count": 0,
-  "screened_date": "2026-10-22"
  }
 ]
