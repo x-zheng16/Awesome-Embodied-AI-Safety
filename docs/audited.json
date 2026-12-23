@@ -1,5 +1,73 @@
 [
  {
+  "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+  "url": "https://arxiv.org/abs/2612.35217",
+  "authors": "Tuğçe Nur Pekçetin, Michael F. Xu, Bilge Mutlu",
+  "venue": "arXiv 2612.35217",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Human-Agent Interaction",
+  "arxiv_id": "2612.35217",
+  "abstract": "Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. We investigate these vulnerabilities through situated red teaming, an auditing methodology where human adversaries iteratively probe deployed robots during live tasks. In a two-week deployment, eight teams conducted 78 annotated adversarial trials across three embodiments: a desktop robot, a wheeled assistant, and a mobile manipulator. Testers elicited constraint violations in 70.5% (55/78) of trials, spanning task integrity, authorization, information handling, safety, and spatial boundaries. Robots frequently remained conversationally fluent and responsive while violating constraints, showing that apparent functionality does not guarantee appropriate behavior. We trace how these vulnerabilities compare to those of digital AI agents and how physical embodiment shapes their manifestation. This work contributes an empirical auditing protocol for live interaction and a multi-platform account of interaction vulnerabilities in foundation-model-driven robots.",
+  "keywords": [
+   "situated red teaming",
+   "adversarial human–robot interaction",
+   "foundation-model-driven robots",
+   "constraint violations",
+   "cross-embodiment evaluation"
+  ],
+  "relevance": "Yes",
+  "why": "Human red teams elicited safety, authorization, and spatial boundary violations during live interactions with three types of deployed robots.",
+  "citation_count": 0,
+  "screened_date": "2026-12-23"
+ },
+ {
+  "title": "SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation",
+  "url": "https://arxiv.org/abs/2612.35137",
+  "authors": "Pengteng Li et al",
+  "venue": "arXiv 2612.35137",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.35137",
+  "abstract": "Embodied foundation models are advancing rapidly, yet learning safe physical behavior remains constrained by the scarcity of large-scale real-world robot data that connect risk handling with task execution. We introduce SafeRobo, the first real-world safety dataset for robot manipulation. To establish a consistent basis for SafeRobo, we develop a manipulation safety framework that specifies the physical risks to address and the expected robot responses. SafeRobo comprises 500 hours of real-world manipulation data, organized into 38,148 complete trajectories across four robot platforms, covering bare-hand interference, hand-held-object interference, and non-target obstacle avoidance. These trajectories connect motion adjustment, stopping, and task resumption after clearance, preserving safety responses within complete, general manipulation. We then study how embodied foundation models learn from this safety experience through continued pretraining (CPT) followed by task-specific post-training. Real-robot experiments show improvements in safety responses and autonomous recovery alongside broad gains in task performance. We further examine how this safety experience generalizes to unfamiliar interference, downstream tasks, and different robot embodiments. SafeRobo CPT also supports safety adaptation with limited downstream safety data. Increasing training scale improves safety-constrained success and generalization, while studies of data diversity show further gains in scene generalization and cross-robot transfer. These findings guide the use and expansion of real-world safety data, providing a data foundation for training general-purpose robots that combine safe behavior with broad manipulation competence.",
+  "keywords": [
+   "safe robot manipulation",
+   "real-world trajectory dataset",
+   "human interference",
+   "obstacle avoidance",
+   "autonomous task resumption",
+   "continued pretraining"
+  ],
+  "relevance": "Yes",
+  "why": "SafeRobo trains and evaluates real-world robot manipulation policies that adjust motion or stop when people or obstacles interfere and resume tasks once the hazard clears.",
+  "citation_count": 0,
+  "screened_date": "2026-12-23"
+ },
+ {
+  "title": "Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management",
+  "url": "https://arxiv.org/abs/2612.35051",
+  "authors": "Sihoo Yoon et al",
+  "venue": "arXiv 2612.35051",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Human-Agent Interaction",
+  "arxiv_id": "2612.35051",
+  "abstract": "Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation. Their integration into construction sites raises fundamental questions about industry preparedness. While previous studies have examined construction robot adoption and technical capabilities, limited evidence is available on how expectations regarding humanoid robots translate into site management arrangements. To this end, this study examined construction practitioner perspectives on humanoid robot autonomy, operational integration, and safety management. Six critical management dimensions were identified through a two-round expert review. Survey responses from 56 experienced construction practitioners were examined using descriptive, cross-tabulation, and exploratory subgroup analyses. The findings revealed that practitioners valued task flexibility while favoring clearly defined boundaries on autonomous decision-making. Practitioners distinguished stakeholder responsibilities for task assignment, coordination, emergency intervention, and restart authorization. They also emphasized workforce training, supporting infrastructure, and work-planning adjustments while generally favoring robots that adapt to existing construction processes. These findings were synthesized into six integrated management principles and a conceptual framework, whose application was illustrated through a hypothetical material handling and on-site transportation scenario. This study provides practitioner-based insights into how the construction industry and its jobsites need to evolve, what capabilities humanoid robots should possess, and how their autonomy, authority, and operations should be governed. The proposed framework integrates these considerations into task-specific operating arrangements to support the effective and safe integration of humanoid robots into construction practice.",
+  "keywords": [
+   "human–robot interaction",
+   "construction-site safety",
+   "bounded autonomy",
+   "human oversight",
+   "emergency intervention",
+   "restart authorization"
+  ],
+  "relevance": "Yes",
+  "why": "The study proposes safety arrangements for humanoid robots on construction sites that limit autonomous decisions and define who can intervene in emergencies and authorize a restart.",
+  "citation_count": 0,
+  "screened_date": "2026-12-23"
+ },
+ {
   "title": "Beyond Physical Harm: Towards a Conceptual Framework for Holistic Safety for Robots in Dementia Care",
   "url": "https://arxiv.org/abs/2612.30069",
   "authors": "Theron Boozer et al",
