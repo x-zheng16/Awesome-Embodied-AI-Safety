@@ -1,5 +1,162 @@
 [
  {
+  "title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
+  "url": "https://arxiv.org/abs/2612.36688",
+  "authors": "Radouane Bouchekir, Damir Safin, Dian Balta",
+  "venue": "arXiv 2612.36688",
+  "year": "2026",
+  "layer": "Agentic",
+  "subcat": "Tool Use and Skill",
+  "arxiv_id": "2612.36688",
+  "abstract": "Large language model (LLM) agents increasingly act on users' behalf through external tools and services, exposing a gap between authentication and task-level authorization. Today an agent acts under a bearer credential that impersonates the user. Such a credential carries neither an agent identity nor a verifiable record of the authority the user delegated, so a relying party cannot verify that a specific agent is acting for a specific user under a delegation the user authorized. This gap becomes particularly problematic under indirect prompt injection (IPI), where attacker-controlled instructions embedded in untrusted content can influence which actions an agent proposes while the underlying credentials remain valid. In this paper, we present AgentGuard, a security guardrail that separates authentication from task-level authorization and enforces both outside the agent model. Authenticated delegation establishes the standing authority to an agent, and just-in-time policy synthesis narrows that authority to the current task. Unlike defenses that ask a model to detect injected instructions, AgentGuard never classifies content. The synthesizer selects from an operator-defined authorization taxonomy, the resulting policy is formally verified in answer set programming against a set of safety properties and checked against the request by chain-of-verification before it governs any action. Across six LLMs on AgentDojo benchmark, AgentGuard reduces the success rate of benchmark injection attacks at the tool boundary to near zero, while leaving utility under attack and benign utility within one percentage point of the undefended agent. In terms of AgentGuard overhead, the enforcement layer multiplies episode time by 5.6x over all episodes, while the agent's own context grows by about 14%.",
+  "keywords": [
+   "authenticated delegation",
+   "task-level authorization",
+   "just-in-time policy synthesis",
+   "formal policy verification",
+   "tool-use enforcement",
+   "indirect prompt injection"
+  ],
+  "relevance": "Yes",
+  "why": "AgentGuard enforces task-specific permissions at the tool boundary to prevent indirect prompt injections from triggering unauthorized actions by autonomous LLM agents.",
+  "citation_count": 0,
+  "screened_date": "2026-12-24"
+ },
+ {
+  "title": "Learning Symbolic Control Barrier Functions for Efficient and Safe Navigation in Geometrically Irregular Environments",
+  "url": "https://arxiv.org/abs/2612.36621",
+  "authors": "Lufeng Xu et al",
+  "venue": "arXiv 2612.36621",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.36621",
+  "abstract": "Constructing compact control barrier functions (CBFs) that accurately capture irregular safe regions remains an important yet challenging problem in safe robot navigation. Although learning CBFs from demonstrations can preserve more navigable space than simple geometric approximations, dense datasets can increase training costs and complex learned models can complicate interpretation and implementation in robots with limited computational resources. To address these challenges, this paper proposes a novel learning methodology that synthesizes explicit and compact CBF expressions by integrating a neighborhood inflation-based data reduction strategy with a Transformer-guided radial basis function (RBF) architecture. The framework consists of four stages. First, empirical safety data are collected, and conditions for safety certification over continuous regions are derived using Lipschitz bounds. Second, the data reduction strategy employs neighborhood inflation to select critical safe states whose adaptive neighborhoods collectively preserve the empirical safe region. This reduces the dataset size without sacrificing safety guarantees. Third, the reinforcement learning method guides a Transformer to select critical RBF centers from a data dictionary, while coefficient optimization completes the symbolic CBF expressions. Finally, the computational efficiency, safety compliance, and reduced geometric conservatism of the synthesized CBFs are validated through high-fidelity simulations and lab-scale experiments with unmanned surface vessels (USVs).",
+  "keywords": [
+   "symbolic control barrier functions",
+   "safe robot navigation",
+   "Lipschitz safety certification",
+   "neighborhood inflation",
+   "Transformer-guided RBF selection",
+   "unmanned surface vessels"
+  ],
+  "relevance": "Yes",
+  "why": "The paper learns compact control barrier functions to keep robots within certified safe regions during navigation and validates them in simulations and physical trials with unmanned surface vessels.",
+  "citation_count": 0,
+  "screened_date": "2026-12-24"
+ },
+ {
+  "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+  "url": "https://arxiv.org/abs/2612.36512",
+  "authors": "Mohammed Alshaalan, Miguel R. D. Rodrigues",
+  "venue": "arXiv 2612.36512",
+  "year": "2026",
+  "layer": "Agentic",
+  "subcat": "Tool Use and Skill",
+  "arxiv_id": "2612.36512",
+  "abstract": "Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fails but a fluent, optimization-based adversarial suffix induces an attacker-chosen tool call while evading a standard perplexity filter. We ask whether predictive entropy provides a pre-action screen that complements perplexity, without fitting detector weights. We test this with CPD Online, an entropy change-point monitor previously applied to direct user prompts, on untrusted tool observations across five attack-generation methods against Llama-3.1-8B, Qwen3-4B, and Ministral-3-8B. On fluent AdvPrompter attacks, adding CPD Online to a held-out mean- and windowed-perplexity screen raises recall by 21 and 30 percentage points on Llama3.1 and Ministral3 against broad benign traffic under the same 5% training-benign false-positive constraint. Detector-blind TAP attacks confirm transfer beyond AdvPrompter: against 1,208 benign outputs, CPD Online reaches 0.99, 0.92, and 0.97 AUROC on Llama3.1, Qwen3, and Ministral3, and exceeds every evaluated windowed-perplexity configuration on Llama3.1. Among IterInject attacks passing every evaluated perplexity threshold, CPD Online detects 90% on Qwen3 and 75% on Ministral3. Perplexity filters remain effective when suffixes contain locally improbable tokens; CPD Online can instead detect fluent suffixes whose anomaly appears as a sustained predictive-entropy shift. Finally, form-and-length-matched controls and likelihood-adaptive attacks reveal a boundary shared by these statistical monitors: they detect attack-induced distribution shifts, not malicious intent, so CPD Online is a screen for optimized suffixes rather than a general injection defense. In our same-tool tests, CPD adds no significant recall over perplexity.",
+  "keywords": [
+   "indirect prompt injection",
+   "tool-using LLM agents",
+   "adversarial suffixes",
+   "predictive entropy change-point detection",
+   "perplexity filtering"
+  ],
+  "relevance": "Yes",
+  "why": "The paper evaluates a pre-action defense against indirect prompt injections in tool observations that induce autonomous LLM agents to make attacker-chosen tool calls.",
+  "citation_count": 0,
+  "screened_date": "2026-12-24"
+ },
+ {
+  "title": "DARS: Risk-Calibrated Trajectory Switching for Frozen Scorers in End-to-End Autonomous Driving",
+  "url": "https://arxiv.org/abs/2612.36469",
+  "authors": "Xinyu Wang et al",
+  "venue": "arXiv 2612.36469",
+  "year": "2026",
+  "layer": "Planning",
+  "subcat": "Trajectory Planning",
+  "arxiv_id": "2612.36469",
+  "abstract": "Generation-and-scoring planners execute the best-scored of thousands of candidate trajectories, and their scorers are rarely retrained once released, because retraining needs labels for every candidate. On the NAVSIM benchmark, however, the trajectories chosen by two leading released scorers fall 10.5 points below the best candidate in their own pool on a 100-point driving score. This paper proposes dual-scorer abstaining risk-calibrated switching (DARS), which raises the score of the trajectory that a released planner executes. The key insight is that a released planner can be improved without retraining, by deciding in each scene only whether to replace its chosen trajectory with a better-scoring alternative that is no less safe. DARS draws at most six alternatives from the top-ranked candidates of different released scorers. From labels in which surrounding vehicles react to the ego vehicle, it learns by ridge regression how each alternative changes the score and every safety term. It switches only when the predicted gain exceeds a calibrated threshold after every predicted safety loss is penalized, and otherwise keeps the released trajectory. On unseen logs, DARS raises the driving score of two frozen scorers by 1.10 and 1.13 points, 2.4 to 3.4 times the gain of ensembling the same scorers, with every safety term essentially unchanged. Applied unchanged to a released two-stage scorer, it adds 0.72 points and cuts its collision and time-to-collision losses by 28% and 35%. With both scorers, the complete pipeline runs at 87 ms per scene on a consumer GPU.",
+  "keywords": [
+   "autonomous driving",
+   "trajectory selection",
+   "risk-calibrated switching",
+   "selective abstention",
+   "frozen trajectory scorers",
+   "NAVSIM"
+  ],
+  "relevance": "Yes",
+  "why": "DARS explicitly penalizes predicted safety losses when deciding whether to switch an autonomous vehicle’s planned trajectory and reduces collision and time-to-collision losses for a two-stage scorer.",
+  "citation_count": 0,
+  "screened_date": "2026-12-24"
+ },
+ {
+  "title": "SkyWard: Learning Visual Lookahead Risk When Local Geometry Fails in UAV-VLN",
+  "url": "https://arxiv.org/abs/2612.36200",
+  "authors": "Xiaoyu Zhai, Shuxiang Zhang, Zhuqing Wang",
+  "venue": "arXiv 2612.36200",
+  "year": "2026",
+  "layer": "Perception",
+  "subcat": "Cross-Modal Perception",
+  "arxiv_id": "2612.36200",
+  "abstract": "Explicit local 3D geometry helps aerial vision-language models judge nearby obstacle clearance, yet training with reliable local cues can reduce the risk predictor's sensitivity to RGB when anticipating hazards farther ahead. We study this multimodal shortcut through controlled interventions on geometric and visual inputs and introduce SkyWard, a single-pass, multi-head policy for outdoor UAV Vision-Language Navigation (UAV-VLN). SkyWard predicts 20 m lookahead risk along future paths, uses visual risk to gate rerouting, and pairs cruise control with a separate landing procedure for verified physical touchdown. Across StartLux-4B and Qwen2.5-VL-3B, corridor dropout improves high-risk recall when clearances are masked and increases RGB sensitivity under clean geometry, while cross-trajectory conflict-aware training (+CAT) further improves recall under false-safe conflicts. Across 300 AirSim episodes, SkyWard Full achieves 73.3% verified touchdown success at 89.1 ms median decision latency. In comparison, StartLux +CAT trades clean-depth success (67.3%) for conflict robustness, Qwen2.5-VL-3B reaches 67.3% after single-scalar stop-logit calibration, and a zero-retraining median filter recovers touchdown success under severe depth noise.",
+  "keywords": [
+   "UAV vision-language navigation",
+   "RGB–geometry shortcut learning",
+   "visual lookahead risk prediction",
+   "corridor dropout",
+   "cross-modal conflict robustness"
+  ],
+  "relevance": "Yes",
+  "why": "SkyWard identifies how overreliance on local geometry causes UAVs to miss visually apparent hazards and improves risk detection when depth cues are missing or falsely indicate a safe path.",
+  "citation_count": 0,
+  "screened_date": "2026-12-24"
+ },
+ {
+  "title": "MARVEL: Safe and Resilient Multi-Agent Reinforcement Learning under Actuator-Side Attacks",
+  "url": "https://arxiv.org/abs/2612.35837",
+  "authors": "Keshawn Smith, Mohamadamin Rajabinezhad, Shan Zuo",
+  "venue": "arXiv 2612.35837",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.35837",
+  "abstract": "Multi-agent reinforcement learning (MARL) enables cooperative decision-making in connected autonomous vehicles (CAVs), yet ensuring safety under actuator-side corruptions remains challenging. While recent advances in safe reinforcement learning integrate control barrier function (CBF)-based safety filtering and reward shaping to encourage policies to internalize safety constraints, extending this paradigm to address resilience against actuator-side attacks remains largely unexplored. We propose MARVEL, a unified framework for resilience-aware cooperative learning and control that integrates attack-resilient control barrier functions (AR-CBFs) into MARL training. MARVEL combines attack-resilient safety filtering with resilience-aware reward shaping to minimize corrective interventions and preserve future maneuver feasibility, encouraging policies to internalize both safety and resilience objectives. Preliminary CARLA highway experiments using only a nominal CBF-QP at runtime suggest that MARVEL reduces collision rates under attack from 18% to 4% and recovery time by 65% compared with filter-only training, while reducing training-time filter interventions from 28.4% to 11.3%. Physical validation on cooperative F1TENTH vehicles is planned.",
+  "keywords": [
+   "actuator-side attacks",
+   "safe multi-agent reinforcement learning",
+   "attack-resilient control barrier functions",
+   "resilience-aware reward shaping",
+   "cooperative autonomous driving"
+  ],
+  "relevance": "Yes",
+  "why": "MARVEL trains cooperative autonomous vehicle controllers to resist actuator-side attacks using safety filtering and reward shaping, reducing collisions and recovery time in simulation.",
+  "citation_count": 0,
+  "screened_date": "2026-12-24"
+ },
+ {
+  "title": "Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution",
+  "url": "https://arxiv.org/abs/2612.35640",
+  "authors": "Lakmina Gamage et al",
+  "venue": "arXiv 2612.35640",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.35640",
+  "abstract": "Discrete vision-language navigation systems face a critical planning-execution gap as planners predict action chunks while agents execute commands step-by-step, unable to respond to obstacles appearing during execution. This problem is amplified in modern Chain-of-Thought Vision-Language Navigation (VLN) systems where inference takes several seconds. We address this with a hierarchical architecture that inserts a learned low-level controller between a frozen Vision-Language Model (VLM) planner (FantasyVLN) and the Habitat simulator. The controller operates at every action step, receiving depth observations and VLM commands, deciding whether to execute, override, or hold position. Our compact CNN policy (144K parameters) trains with Proximal Policy Optimisation (PPO) using offline replay that pre-records VLM sequences, eliminating inference overhead for single-GPU training. The reward combines intent-following, intent-miss penalty, collision penalty, and proximity shaping. On Habitat Matterport 3D (HM3D) minival across 100 episodes, our controller achieves 22% collision-free navigation with 99% task completion and 86.6% VLM intent rate, versus 6% collision-free and 100% stop rate for raw VLM execution. Ablation study confirms both collision penalty and proximity shaping reward terms are essential. Removing collision penalty increases collisions 96-fold while removing proximity shaping produces over-conservative behavior refusing 71% of forward commands. Our modular design provides per-step reactive safety for any discrete VLN planner.",
+  "keywords": [
+   "discrete vision-language navigation",
+   "reactive robot control",
+   "depth-based collision avoidance",
+   "runtime action overrides",
+   "planner–controller hierarchy"
+  ],
+  "relevance": "Yes",
+  "why": "A learned low-level controller uses depth observations at each step to override unsafe navigation commands, improving collision-free execution without changing the planner.",
+  "citation_count": 0,
+  "screened_date": "2026-12-24"
+ },
+ {
   "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
   "url": "https://arxiv.org/abs/2612.35217",
   "authors": "Tuğçe Nur Pekçetin, Michael F. Xu, Bilge Mutlu",
@@ -5236,95 +5393,5 @@
   "why": "Directly presents attacks exploiting safety filter inadequacy in humanoid robot control, causing collisions, which is core embodied AI safety.",
   "citation_count": 0,
   "screened_date": "2026-10-27"
- },
- {
-  "title": "AgentPhishing: A Benchmark of LLM Email Agents Under Adaptive Attack",
-  "url": "https://arxiv.org/abs/2610.31404",
-  "authors": "Justin Tan, Miao Li, Ding Zhao",
-  "venue": "arXiv 2610.31404",
-  "year": "2026",
-  "layer": "Agentic",
-  "subcat": "Tool Use and Skill",
-  "arxiv_id": "2610.31404",
-  "abstract": "Computer-use agents increasingly handle private information and act on users' behalf across desktop and web applications, including email. Phishing therefore poses privacy and security risks that depend not only on whether agents recognize malicious messages, but also on how they respond. Existing phishing datasets were developed primarily for conventional detection, leaving agent susceptibility to persuasive malicious requests insufficiently characterized. To expose vulnerabilities that pre-existing datasets may miss, we introduce AgentPhishing, a benchmark for evaluating whether persuasive phishing attacks can evade detection and induce LLM email agents to comply with malicious requests. We develop PhishOpt, which optimizes reusable email-generation skills against individual agents under fixed benchmark constraints and a realism constraint. We analyze the generated emails using Cialdini's persuasion principles to identify strategies associated with agent failures and use these findings to construct a universal generation skill. Our evaluation shows that agents can handle pre-existing phishing emails safely yet remain susceptible to attacks adapted to agent behavior, while in an AgentPhishing evaluation of nine agents, four exhibit phishing-detection rates below $10\\%$ and malicious-request compliance rates above $45\\%$. These results highlight the limits of inferring agent safety from conventional phishing evaluations and the need to assess how agents respond to persuasive malicious requests.",
-  "keywords": [
-   "phishing attacks",
-   "LLM email agents",
-   "adaptive attack optimization",
-   "persuasion principles",
-   "agent safety evaluation",
-   "malicious request compliance"
-  ],
-  "relevance": "Yes",
-  "why": "Directly evaluates safety of autonomous computer-use/email agents against adaptive phishing attacks, measuring malicious-request compliance of real tool-using agents.",
-  "citation_count": 0,
-  "screened_date": "2026-10-24"
- },
- {
-  "title": "Certified Execution Harness for Agentic AI: Safe and Least-Intrusive Petri-Net Supervisory Control Between Reasoning and Action",
-  "url": "https://arxiv.org/abs/2610.31376",
-  "authors": "Chao Gu, Quanyan Zhu",
-  "venue": "arXiv 2610.31376",
-  "year": "2026",
-  "layer": "Agentic",
-  "subcat": "Tool Use and Skill",
-  "arxiv_id": "2610.31376",
-  "abstract": "This paper studies the problem of safe tool execution for large language model (LLM) agents under prompt injection. Using Petri nets, we formalize the execution harness between the LLM and its tools as a supervisory control problem, in which marks represent capabilities, approvals and budgets. Since a transition fires only if the marks it needs are present, an injected request whose preconditions are unmet or already spent is refused regardless of its wording. Treating tool outcomes as uncontrollable, we enforce safety by the conventional maximally permissive supervisor, and this safety transfers to the running system under four assumptions. Moreover, to capture an agent that may propose again after a refusal, we introduce the notion of a replanning closed loop, in which each retry costs an inference call. We show that, in this loop, the conventional supervisor can be arbitrarily more intrusive than a stricter safe one. Furthermore, for a given proposer model, the maximally permissive least-intrusive supervisor is characterized as a value-threshold refinement of the conventional one. Under precise conditions, this refinement orders two concurrent actions by at most one monitor place. On an autonomous release agent, we find by synthesis that safe deployment requires a step that the supervisor can refuse after a rollout starts.",
-  "keywords": [
-   "Petri-net supervisory control",
-   "prompt injection defense",
-   "least-intrusive certification",
-   "replanning closed loop",
-   "tool execution safety"
-  ],
-  "relevance": "Yes",
-  "why": "Formalizes a certified execution harness that enforces safe tool execution for LLM agents under prompt injection, directly addressing agentic-layer tool-use safety.",
-  "citation_count": 0,
-  "screened_date": "2026-10-24"
- },
- {
-  "title": "KinoUAV: A Benchmark for Safe and Stable UAV Vision-Language Navigation with Kinodynamic Modeling",
-  "url": "https://arxiv.org/abs/2610.30609",
-  "authors": "Chenyao Yang et al",
-  "venue": "arXiv 2610.30609",
-  "year": "2026",
-  "layer": "Planning",
-  "subcat": "Trajectory Planning",
-  "arxiv_id": "2610.30609",
-  "abstract": "Unmanned aerial vehicles (UAVs) have recently emerged as important remote sensing platforms, and UAV navigation has shown great potential in remote sensing applications. However, existing methods do not explicitly incorporate kinodynamic modeling or safety distances into trajectory generation, resulting in high absolute yaw rates, frequent collisions, and low navigation success rates, which limit safety and motion stability. To address this challenge, we introduce KinoUAV, a kinodynamic benchmark comprising a dataset and KinoUAV-Agent. First, we develop a hierarchical kinodynamic trajectory generation pipeline that drives UAV through acceleration actions. It uses waypoint chains from global planning and generates trajectories segment by segment under velocity, acceleration, and jerk constraints, reducing oscillations and improving trajectory stability. Furthermore, we introduce directional free-space distance (DFD) labels into the constructed dataset to describe the available clearance for safe motion decisions. The proposed KinoUAV-Agent predicts DFDs and uses them to generate safe actions, decoupling perception from action decision-making. This design enables autonomous obstacle avoidance and improves navigation safety. The benchmark incorporates the proposed Cruise-Seek task, in which the UAV first enters the target region and then searches for the target, reducing the difficulty of target search and improving navigation success. Experiments on KinoUAV show that KinoUAV-Agent outperforms existing methods, achieving the highest success rate while maintaining lower absolute yaw rates and collision rates. These results demonstrate the effectiveness of kinodynamic modeling for safe and stable UAV navigation.",
-  "keywords": [
-   "UAV navigation",
-   "kinodynamic trajectory generation",
-   "vision-language navigation",
-   "directional free-space distance",
-   "collision avoidance",
-   "motion stability"
-  ],
-  "relevance": "Yes",
-  "why": "Directly addresses safe trajectory planning for UAVs via kinodynamic constraints and safety-distance-aware navigation, a core embodied AI safety topic.",
-  "citation_count": 0,
-  "screened_date": "2026-10-24"
- },
- {
-  "title": "Alpha: Systematic Fault Injection and Robustness Evaluation for LLM-Driven Embodied Manipulation",
-  "url": "https://arxiv.org/abs/2610.30197",
-  "authors": "Jona Joy",
-  "venue": "arXiv 2610.30197",
-  "year": "2026",
-  "layer": "Planning",
-  "subcat": "Task Planning",
-  "arxiv_id": "2610.30197",
-  "abstract": "Large language models (LLMs) are increasingly integrated into embodied robotic planning, yet standard benchmarks primarily evaluate end-to-end task completion in nominal environments, obscuring failure origins across the execution stack. We present Alpha, a systematic fault-injection and robustness-evaluation framework for LLM-driven manipulation in simulation. Alpha injects calibrated faults across perception (sensor lag), actuation (grip slip), kinematics (unreachable targets), and planning (planner-output corruption), alongside concurrent conditions. To separate physical vulnerabilities from planner sensitivities, we introduce a matched methodology pairing an LLM agent (Llama-3 via Ollama) against a deterministic Scripted Oracle planner across a balanced 150-episode matrix under identical seeds, geometries, and safety criteria. Across the matrix, the Oracle achieves 64.0% (48/75) success while the LLM achieves 44.0% (33/75) (paired McNemar p = 3.01 x 10^-4). Crucially, excluding planner-output corruption, performance across all physical and kinematic conditions is identical: 55.0% (33/60) for both planners with zero discordant pairs (McNemar p = 1.00). This demonstrates that physical actuator slip, kinematic reach boundaries, and perceptual staleness affect deterministic controllers and LLM planners equivalently. The performance gap is driven entirely by planner-output corruption (100% Oracle vs. 0% LLM), isolating the prompt-to-JSON serialization and validation interface rather than a cognitive reasoning deficit. We also audit 169 historical pilot attempts for transparency.",
-  "keywords": [
-   "fault injection",
-   "robustness evaluation",
-   "LLM planning",
-   "failure attribution",
-   "simulation benchmarking"
-  ],
-  "relevance": "Yes",
-  "why": "Directly evaluates robustness and failure modes (fault injection) of LLM-driven embodied manipulation planners, isolating planner-output corruption as the key vulnerability in the planning stack.",
-  "citation_count": 0,
-  "screened_date": "2026-10-24"
  }
 ]
