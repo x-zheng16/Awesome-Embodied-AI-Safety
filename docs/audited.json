@@ -1,5 +1,51 @@
 [
  {
+  "title": "CPS-Aware Robustness Evaluation of Camera Perception in Autonomous Driving",
+  "url": "https://arxiv.org/abs/2612.39590",
+  "authors": "Cheng Chen, Xiangwei Zhou, Xugui Zhou",
+  "venue": "arXiv 2612.39590",
+  "year": "2026",
+  "layer": "Perception",
+  "subcat": "Visual Perception",
+  "arxiv_id": "2612.39590",
+  "abstract": "Camera-based perception in autonomous driving is a cyber-physical interface whose outputs are consumed by downstream planning and control. The relevance of a perception error to these consumers depends on its magnitude, direction, and operating context. Although existing diagnostics characterize errors in specific settings, it remains unclear how consistently defense gains persist across perception tasks, attacks, defenses, and environmental conditions, and where substantial residual errors concentrate within each task. This paper presents an empirical robustness study of camera perception in autonomous driving from a cyber-physical systems (CPS) perspective, organized by reusable principles for selecting error diagnostics, conditioning variables, and baseline comparisons. We apply them to traffic sign detection, lead vehicle distance estimation, and lane line prediction under stochastic, digital, and physical attacks and four defense families, using real driving data and weather-controlled simulation. We report distance error by range bin, signed distance bias, lane error by prediction horizon, and interaction residuals for weather and attacks. Short-range distance MAE under APGD is 3.7 times the overall value, and fog combined with APGD or CAP produces distance errors beyond the additive baseline. Defense gains vary across attacks and operating conditions, while preprocessing and restoration can introduce systematic distance bias. These findings provide an empirical basis for comparing perception defenses by their residual error profiles and prioritizing operating conditions for downstream controller validation.",
+  "keywords": [
+   "autonomous driving",
+   "camera perception robustness",
+   "adversarial defense evaluation",
+   "range-dependent distance error",
+   "lane prediction horizon",
+   "weather–attack interactions"
+  ],
+  "relevance": "Yes",
+  "why": "The study evaluates how attacks, defenses, and weather affect camera-based traffic sign detection, vehicle distance estimation, and lane prediction in autonomous driving, highlighting residual errors relevant to planning and control.",
+  "citation_count": 0,
+  "screened_date": "2026-12-25"
+ },
+ {
+  "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+  "url": "https://arxiv.org/abs/2612.38895",
+  "authors": "Miguel Lourenço et al",
+  "venue": "arXiv 2612.38895",
+  "year": "2026",
+  "layer": "Agentic",
+  "subcat": "Tool Use and Skill",
+  "arxiv_id": "2612.38895",
+  "abstract": "AI agents are increasingly deployed to perform complex real-world tasks, enabling unprecedented levels of automation and flexibility. However, this emerging paradigm challenges existing system-level security models, which were designed around static and identity-based authorization. Such authorization mechanisms are poorly suited to AI agents, whose resource needs can vary substantially depending on the agent's task and external environment. This mismatch has introduced a new class of security vulnerabilities, including indirect prompt injection and poisoned agent skills, which can lead to unauthorized actions such as data exfiltration and remote code execution. In this vision paper, we argue that securing agentic AI systems requires rethinking authorization at the operating-system boundary. We propose \"intent-driven capabilities\", a new authorization abstraction that dynamically derives task-specific resource bounds from the user's prompt and enforces least-privilege access. This approach provides a natural security foundation for next-generation agentic sandboxes.",
+  "keywords": [
+   "intent-driven capabilities",
+   "OS-level sandboxing",
+   "least-privilege authorization",
+   "agent tool use",
+   "indirect prompt injection",
+   "poisoned agent skills"
+  ],
+  "relevance": "Yes",
+  "why": "The paper proposes task-specific OS permissions to limit unauthorized actions by autonomous tool-using agents compromised through indirect prompt injection or poisoned skills.",
+  "citation_count": 0,
+  "screened_date": "2026-12-25"
+ },
+ {
   "title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
   "url": "https://arxiv.org/abs/2612.36688",
   "authors": "Radouane Bouchekir, Damir Safin, Dian Balta",
