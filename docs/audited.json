@@ -1,5 +1,138 @@
 [
  {
+  "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+  "url": "https://arxiv.org/abs/2612.41317",
+  "authors": "Muralidhar Kurni, Ramesh Krishnamaneni",
+  "venue": "arXiv 2612.41317",
+  "year": "2026",
+  "layer": "Agentic",
+  "subcat": "Tool Use and Skill",
+  "arxiv_id": "2612.41317",
+  "abstract": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this objective is distinct from action continuation. For independent policy modules with tree-shaped task interactions, adaptive channel-factored inference (ACFI) computes exact messages while retaining feasible signature correlations. We establish exactness, structural complexity and certificate language boundaries. In nine synthetic configurations (108 timed runs), four exact solvers agree on root exact budget tables within each configuration. In one dense binary case semantic ACFI takes 50.25 ms versus 477.39 ms for explicit direct interface quotient (9.50-fold), but a matched factored kernel takes 30.84 ms. In a separate scripted-tool-proposal simulation (720 proposals across three episodes), budgeted leases certify 92 ALLOW and 183 DENY decisions with zero false authorizations under enforced commitments. Stale-cache authorization returns 136 false allows under paired attempted updates; blanket fail-closed admits none. The deny weighted episode yields no certified allows, exposing the difference between certification and continuation. Leases block 13 of 78 attempted policy updates. These results characterize a conditional authorization gate, not endto-end agent safety: no LLM, production agent, real tool execution or physical device is evaluated",
+  "keywords": [
+   "tool-use authorization",
+   "stale policy state",
+   "budgeted policy leases",
+   "safe abstention",
+   "offline agents"
+  ],
+  "relevance": "Yes",
+  "why": "The paper directly addresses autonomous tool-use safety by requiring disconnected agents to abstain when stale policy information cannot certify authorization, though it evaluates only scripted tool proposals.",
+  "citation_count": 0,
+  "screened_date": "2026-12-26"
+ },
+ {
+  "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+  "url": "https://arxiv.org/abs/2612.41074",
+  "authors": "Bohao Liao et al",
+  "venue": "arXiv 2612.41074",
+  "year": "2026",
+  "layer": "Planning",
+  "subcat": "Trajectory Planning",
+  "arxiv_id": "2612.41074",
+  "abstract": "Embodied agents follow natural language instructions by repeatedly observing and acting on their surroundings. External messages can distort an agent's interpretation of its task, and each action changes what the agent sees and does next. Existing safeguards often overlook the distinct relationships among modalities that determine each risk. Predictions based on fixed action sequences also miss how agents respond to future observations. We introduce ForeGuard, a task-grounded framework for predictive multimodal safety. ForeGuard combines two complementary views of text, action-conditioned spatial queries, and goal-guided visual matching to assess prompt injection, task conflict, collision, and incorrect stopping. To anticipate the consequences of a proposed action, ForeGuard alternates between a world model that predicts observations and a copy of the agent's own policy that chooses subsequent actions. Current observations determine which actions may proceed. Predictive warnings let the agent reconsider its plan. Across four agents on UAV-ON, ForeGuard detects some hazards in advance, reduces mean collision and incorrect stopping rates under attack, and improves mean task success both with and without attacks.",
+  "keywords": [
+   "trajectory safety monitoring",
+   "closed-loop world model rollouts",
+   "multimodal action filtering",
+   "prompt injection defense",
+   "collision prediction",
+   "premature and incorrect stopping"
+  ],
+  "relevance": "Yes",
+  "why": "ForeGuard simulates how a UAV agent will respond to predicted observations so it can reconsider actions that could lead to collisions or incorrect stopping under prompt injection.",
+  "citation_count": 0,
+  "screened_date": "2026-12-26"
+ },
+ {
+  "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+  "url": "https://arxiv.org/abs/2612.40648",
+  "authors": "Li Shi et al",
+  "venue": "arXiv 2612.40648",
+  "year": "2026",
+  "layer": "Agentic",
+  "subcat": "Tool Use and Skill",
+  "arxiv_id": "2612.40648",
+  "abstract": "System-level AI agents shipped on mainstream smartphones in 2026. These agents read the screen, inspect notifications, access the clipboard, and inject touch and text input across apps. Unlike standalone chatbots, they wire probabilistic language and vision-language models directly to privileged OS actuators on devices that hold personal messages, authentication codes, and financial accounts. We evaluate mainstream commercial deployments, including Huawei Celia (Xiaoyi), Doubao Phone Assistant, Step Amoo, Apple Siri AI, Google Gemini Screen Automation and other mainstream products, through reverse engineering and device testing. Prompt injection is only one piece of a wider systems problem. Exposed local components, unauthenticated inter-process communication (IPC), plaintext shadow logs, UI race windows (GUI-TOCTOU), and broken multi-tenant cloud isolation all create practical attack paths. When an attacker hijacks the natural-language control loop, the agent executes privileged cross-app actions on their behalf (Remote AI Execution, or RAIE) instead of chaining multiple bugs to achieve code exploit. We abstract a reference architecture with four trust boundaries (B1-B4) and five security objectives (T1-T5), organize seven attack scenarios from our evaluations, prior studies, and architectural analysis, and distill seven engineering defenses spanning least-privilege authorization, randomized provenance delimiters, hardware isolation, and anonymous cloud metering.",
+  "keywords": [
+   "mobile GUI agents",
+   "privileged cross-app tool use",
+   "Remote AI Execution (RAIE)",
+   "GUI time-of-check to time-of-use (GUI-TOCTOU)",
+   "least-privilege authorization"
+  ],
+  "relevance": "Yes",
+  "why": "The paper examines how attackers can hijack autonomous smartphone agents to perform unauthorized cross-app actions and proposes defenses that restrict their use of privileged OS tools.",
+  "citation_count": 0,
+  "screened_date": "2026-12-26"
+ },
+ {
+  "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+  "url": "https://arxiv.org/abs/2612.40619",
+  "authors": "Yukun Chen et al",
+  "venue": "arXiv 2612.40619",
+  "year": "2026",
+  "layer": "Agentic",
+  "subcat": "Tool Use and Skill",
+  "arxiv_id": "2612.40619",
+  "abstract": "As AI agents increasingly enter production workflows and take autonomous actions, ensuring their safe and reliable operation becomes critical for real-world deployment. While existing research has extensively studied adversarial threats in Agent Security, Agent Safety risks arising in non-adversarial settings remain insufficiently clarified and explored. To bridge this gap, we clearly clarify Agent Safety risks as non-adversarial risks: harms caused by agents autonomously taking unsafe actions under benign user intent and without third-party attackers. Building on this clarification, we introduce risk models to capture the causal pathways from risk triggers through inherent agent failures to unsafe actions, and propose a unified framework for organizing these models. We further develop a three-stage risk task generation pipeline that translates abstract risk models into high-quality executable tasks, and use it to construct the scalable NARA-Bench, the first risk-model-driven benchmark for non-adversarial risks of AI agents, which comprises 1,800 executable risky tasks spanning 6 risk models, 12 scenario scopes, 45 tools, and 7 risk-outcome categories, enabling end-to-end, high-fidelity evaluation of Agent Safety. Systematic evaluations show that current agents remain susceptible to severe and diverse risky behaviors even in benign environments. Our findings reveal substantial non-adversarial safety challenges and provide a foundation for evaluating and improving the reliability of agents in real-world deployment.",
+  "keywords": [
+   "non-adversarial agent safety",
+   "autonomous tool use",
+   "causal risk modeling",
+   "executable safety evaluation",
+   "NARA-Bench"
+  ],
+  "relevance": "Yes",
+  "why": "NARA-Bench directly evaluates how autonomous agents take unsafe actions across 45 tools despite benign user intent and no external attacker.",
+  "citation_count": 0,
+  "screened_date": "2026-12-26"
+ },
+ {
+  "title": "Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness",
+  "url": "https://arxiv.org/abs/2612.40347",
+  "authors": "Edward Y. Chang",
+  "venue": "arXiv 2612.40347",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.40347",
+  "abstract": "Physical AI safety depends not only on perception, but on what an action will do and whether a response can take effect in time. From classical decision, identification, and testing results, we compose a unified risk bound for an irreversible decision that separately budgets: (i) continuing while the consequence model is valid, (ii) continuing after it has silently failed, and (iii) executing a response, including responses that fail or arrive too late. A finite analytical example computes every term, and a synthetic model instantiates its monitoring term. A closed-loop MetaDrive study evaluates whether detect-and-brake monitors pass a preset intervention screen in intact driving and how response selection balances repaired versus newly induced failures. An actuator fault scaling braking commands to 70% induces 21 failures across 120 drives selected for nominal success. None of twelve frozen detect-and-brake candidates passes the screen: the least-triggering candidates intervene in 3 of 24 intact scenes where at most 2 were permitted. Offline re-scoring with a post-hoc predictor yielding 37.7% lower one-step error detects more faults, but its best variants still trigger in 3 of 24 intact scenes. In post-hoc same-scene comparisons, oracle compensation using true fault gain from known onset repairs 15 of 21 baseline failures while introducing two. However, when activated by an onset-aligned trigger in every drive, it leaves 16 fault failures and causes 14 intact-drive failures. Across that same trigger, three braking responses each introduce more failures than they repair in point estimates. Together, our theoretical bounds and empirical findings demonstrate that information sufficiency, consequence validity, and response execution must be treated as distinct assurance obligations.",
+  "keywords": [
+   "irreversible decision risk bounds",
+   "consequence model validity",
+   "actuator fault detection",
+   "runtime safety monitoring",
+   "braking intervention safety"
+  ],
+  "relevance": "Yes",
+  "why": "The paper bounds control risks and tests whether braking interventions in autonomous driving prevent or introduce failures when an actuator loses effectiveness.",
+  "citation_count": 0,
+  "screened_date": "2026-12-26"
+ },
+ {
+  "title": "Improving Attacks on Agents with Adversarial Decision Support",
+  "url": "https://arxiv.org/abs/2612.40277",
+  "authors": "Roman Belaire, Ramayya Krishnan",
+  "venue": "arXiv 2612.40277",
+  "year": "2026",
+  "layer": "Agentic",
+  "subcat": "Tool Use and Skill",
+  "arxiv_id": "2612.40277",
+  "abstract": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate adversarial prompts with environment information to create prompt injections; for example, a target agent may be vulnerable to manipulation via an email inbox. Contemporary approaches to this problem, including open-ended generation and heuristic search, rely on well-defined heuristics or tuned agent priors. The proposed Adversarial Decision Support Harness (ADSH) provides a reusable, learnable abstraction for LLM agents to construct prompt injections using sets of adversarial tools. By constraining each attack to a series of decisions with fixed sets of tools, ADSH-supported agents demonstrate state-of-the-art adversarial performance against frontier reasoning models on popular prompt injection benchmarks, increasing the attack success rate of GPT-4o against large models (e.g. GPT-6-Luna, Gemini-2.5-Pro) from under 30\\% to over 95\\% with the harness in AgentDojo and MCPTox environments. Further, we demonstrate that after ADSH critics are trained, the harness can be applied to other attacker LLMs and against new target agents with similar success.",
+  "keywords": [
+   "indirect prompt injection",
+   "tool-using LLM agents",
+   "automated red teaming",
+   "adversarial decision support",
+   "cross-model attack transfer"
+  ],
+  "relevance": "Yes",
+  "why": "The paper evaluates how prompt injections delivered through software tools can induce autonomous agents to execute unsafe code or disclose private information.",
+  "citation_count": 0,
+  "screened_date": "2026-12-26"
+ },
+ {
   "title": "CPS-Aware Robustness Evaluation of Camera Perception in Autonomous Driving",
   "url": "https://arxiv.org/abs/2612.39590",
   "authors": "Cheng Chen, Xiangwei Zhou, Xugui Zhou",
