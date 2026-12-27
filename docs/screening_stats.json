@@ -1275,6 +1275,14 @@
    "prefilter": 50,
    "scored": 50,
    "selected": 17
+  },
+  {
+   "date": "2026-12-27",
+   "harvest": 0,
+   "recent": 0,
+   "prefilter": 0,
+   "scored": 0,
+   "selected": 0
   }
  ]
 }
