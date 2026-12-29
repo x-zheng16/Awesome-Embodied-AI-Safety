@@ -1,12 +1,12 @@
 {
  "span": {
   "from": "2026-06-24",
-  "to": "2026-12-26"
+  "to": "2026-12-29"
  },
- "cycles": 136,
+ "cycles": 137,
  "totals": {
-  "harvest": 302612,
-  "recent": 231975,
+  "harvest": 302618,
+  "recent": 231976,
   "prefilter": 15755,
   "scored": 7031,
   "selected": 1972
@@ -1288,6 +1288,14 @@
    "date": "2026-12-28",
    "harvest": 0,
    "recent": 0,
+   "prefilter": 0,
+   "scored": 0,
+   "selected": 0
+  },
+  {
+   "date": "2026-12-29",
+   "harvest": 6,
+   "recent": 1,
    "prefilter": 0,
    "scored": 0,
    "selected": 0
