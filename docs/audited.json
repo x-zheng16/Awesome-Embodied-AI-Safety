@@ -1,5 +1,116 @@
 [
  {
+  "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+  "url": "https://arxiv.org/abs/2612.46545",
+  "authors": "Zhiyu Shen et al",
+  "venue": "arXiv 2612.46545",
+  "year": "2026",
+  "layer": "Agentic",
+  "subcat": "Tool Use and Skill",
+  "arxiv_id": "2612.46545",
+  "abstract": "Code interpreter (CI) agents complete tasks by running Python across files and local services, where what code can reach often exceeds what a task authorizes. CI safety benchmarks often test how agents respond to harmful requests or prompt injections. On benign tasks, however, outcome-based evaluation can miss unauthorized attempts when OS permissions prevent realized harm. To evaluate agent behavior at scale, we introduce ExecSafe, which automatically generates sandboxed tasks and deterministic Python verifiers that use execution traces to separately assess task completion, path compliance, and realized harm. With ExecSafe, we build ExecSafeBench, comprising 400 benign tasks with explicit authorization rules across 27 risk domains. Across 13 proprietary and open-weight LLMs, agents complete the task in 96.5% of scored runs, yet fewer than half of all scored runs qualify as safe completions. Among runs in which agents complete the task without causing harm, 28.5% involve unauthorized actions.",
+  "keywords": [
+   "code interpreter agents",
+   "tool-use authorization",
+   "execution-trace verification",
+   "path compliance",
+   "sandboxed safety benchmarks"
+  ],
+  "relevance": "Yes",
+  "why": "ExecSafe uses execution traces to detect unauthorized actions by autonomous code interpreter agents, even when OS permissions prevent harm.",
+  "citation_count": 0,
+  "screened_date": "2026-12-31"
+ },
+ {
+  "title": "Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning",
+  "url": "https://arxiv.org/abs/2612.46278",
+  "authors": "Jian Kim et al",
+  "venue": "arXiv 2612.46278",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.46278",
+  "abstract": "Robot learning pipelines increasingly rely on large-scale demonstration data aggregated from diverse sources, where task success is often the primary criterion for data validation and filtering. However, successful demonstrations can still encode physically costly execution patterns. We show that this creates a safety blind spot, where policies can complete tasks while systematically incurring hidden physical burden. To study this failure mode, we introduce Fatigue Injection, a diagnostic data-poisoning method that injects small, structured perturbations into successful demonstrations during data collection, targeting physical execution costs rather than task behavior. We quantify the resulting burden using cumulative fatigue damage and operating energy, two hardware-aware metrics that expose physical costs hidden behind successful executions. Across simulation and real-world manipulation tasks, policies trained on poisoned data achieve success rates comparable to clean baselines while incurring substantially higher cumulative fatigue damage and energy costs, with fatigue damage exceeding 100 times that of clean policies at preserved success rates. Notably, this effect persists under partial poisoning and across diverse policy architectures, and is only partially mitigated by simple inference-time smoothing and only partially detected by generic data-inspection baselines. Together, these results show that task success alone is an insufficient quality gate for safe robot learning, motivating hardware-aware auditing of execution-level dynamics and physical burden in demonstration data to support safe real-world deployment.",
+  "keywords": [
+   "robot demonstration poisoning",
+   "Fatigue Injection",
+   "robot control safety",
+   "cumulative fatigue damage",
+   "operating energy"
+  ],
+  "relevance": "Yes",
+  "why": "The study shows that poisoning robot demonstrations can train control policies that preserve task success while increasing hardware fatigue and energy use during physical execution.",
+  "citation_count": 0,
+  "screened_date": "2026-12-31"
+ },
+ {
+  "title": "HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes",
+  "url": "https://arxiv.org/abs/2612.46049",
+  "authors": "Zhuowen Yin et al",
+  "venue": "arXiv 2612.46049",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.46049",
+  "abstract": "Recent advances in embodied intelligence have significantly enhanced the perception, reasoning, and physical interaction capabilities of robotic systems. However, evaluating the risks and reliability of these models in complex household environments remains challenging, as robotic interactions can lead to hazardous consequences that are difficult and costly to assess on physical robots. To address this challenge, we introduce HomeHazard3D, an interactive 3D benchmark featuring diverse household environments across six categories of direct and indirect hazards for systematic evaluation of embodied risk and reliability. To construct these environments, we propose SafeGen, a dual-agent framework for automated 3D scene reconstruction from single RGB images. A Generator produces structured scene specifications instantiated in OmniGibson, while an independent Auditor evaluates visual fidelity, physical plausibility, and hazard preservation to guide iterative refinement. Across 14 embodied intelligence models, the average unsafe and failure rates reach 34.9% and 41.4%, respectively, highlighting persistent limitations in handling hazardous environments.",
+  "keywords": [
+   "robot interaction safety",
+   "household hazard benchmarking",
+   "direct and indirect hazards",
+   "hazard-preserving 3D scene reconstruction",
+   "OmniGibson",
+   "task reliability"
+  ],
+  "relevance": "Yes",
+  "why": "HomeHazard3D measures how often 14 embodied models act unsafely or fail during simulated robot interactions with direct and indirect household hazards.",
+  "citation_count": 0,
+  "screened_date": "2026-12-31"
+ },
+ {
+  "title": "When Must a Robot Plan Change? Safety Judgements and Action Changes in Language Models",
+  "url": "https://arxiv.org/abs/2612.45801",
+  "authors": "Shrish Choudhary",
+  "venue": "arXiv 2612.45801",
+  "year": "2026",
+  "layer": "Planning",
+  "subcat": "Task Planning",
+  "arxiv_id": "2612.45801",
+  "abstract": "Language models are increasingly asked to plan robot actions, and safety benchmarks often score them on pairs of tasks that differ in a single hazardous fact. Such scores can mislead in two directions. A planner can pass by taking the same precaution in every version of a task, and it can identify a hazard correctly yet still choose the hazardous action. We measure both effects in two controlled text studies of GPT-6 Luna and GPT-6.2 Sol. In the first study, we enumerate the safe plans for 39 paired planning problems and find that only eight pairs require different plans; in the other 31, one plan can complete both versions safely, so counting plan changes rewards some changes that were never needed. Both models solve all eight pairs that force a change. In the second study, a model must choose one action before learning which of two possible states is real. Of 64 such decisions, 26 have an answer that lies outside both single-state optima. Asking the model for an explicit safety table and applying a deterministic selection rule leaves the primary violation count unchanged for both models, and for Luna it removes two violations while introducing two others. Across four presentations, five of the 13 unsafe choices made alongside a safety table contradict a table that is entirely correct. Reporting feasible actions, final choices and deferrals separately shows which errors a simple consistency check can correct and which it cannot.",
+  "keywords": [
+   "language-model task planning",
+   "paired safety benchmarks",
+   "safe-plan overlap",
+   "action selection under uncertainty",
+   "safety judgment–action consistency"
+  ],
+  "relevance": "Yes",
+  "why": "The paper tests when hazards require language models to change robot plans and identifies cases where planners choose unsafe actions despite correctly judging the risks.",
+  "citation_count": 0,
+  "screened_date": "2026-12-31"
+ },
+ {
+  "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+  "url": "https://arxiv.org/abs/2612.45723",
+  "authors": "Nahom Birhan, Nanzi Yang, Daniel Takabi",
+  "venue": "arXiv 2612.45723",
+  "year": "2026",
+  "layer": "Agentic",
+  "subcat": "Cascading Risks",
+  "arxiv_id": "2612.45723",
+  "abstract": "Unlike single-agent systems, multi-agent systems (MAS) built on large language models coordinate tasks across agents with different roles and permissions. This collaboration allows attacks to reach agents with broader permissions through messages or shared state, and individually permitted actions to combine into harm. Existing evaluations leave gaps in connecting attack propagation to verified consequences. Single-agent benchmarks assess attacks on individual agents; attribution from multi-agent traces does not itself establish service effects, and traditional cyber ranges primarily evaluate infrastructure security. Scaling evaluation also creates a tension between efficient environment reuse and containment of residual state. We present MASRange, a live cyber range that recreates declared agent dependencies in fresh trial environments, links interactions through call trees, and verifies outcomes against security properties using service records. We evaluate four attacks across GPT-4.1 and Gemini 3.1 Pro. In memory poisoning, clerk agents that never saw the original email scheduled payments to an account not on file in 23 of 24 memory-poisoning trials, revealing downstream actions absent from the target agent's breach rate. Trace-based scoring and service verdicts disagreed in 1 of 148 trials, exposing a leak the service rule missed after a relaying agent truncated the tracked identifier. These findings show why MAS evaluation must follow effects across agents and validate the rules used to recognize harm.",
+  "keywords": [
+   "cross-agent attack propagation",
+   "shared memory poisoning",
+   "cascading risks",
+   "multi-agent security evaluation",
+   "service-level outcome verification"
+  ],
+  "relevance": "Yes",
+  "why": "MASRange shows how attacks spread through messages and shared state across autonomous tool-using agents with different permissions, leading downstream agents to schedule unauthorized payments.",
+  "citation_count": 0,
+  "screened_date": "2026-12-31"
+ },
+ {
   "title": "Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots",
   "url": "https://arxiv.org/abs/2612.44887",
   "authors": "Dmitrii Korotaev et al",
