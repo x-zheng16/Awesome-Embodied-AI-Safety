@@ -1,15 +1,15 @@
 {
  "span": {
   "from": "2026-06-24",
-  "to": "2026-12-31"
+  "to": "2027-01-01"
  },
- "cycles": 139,
+ "cycles": 140,
  "totals": {
-  "harvest": 306407,
-  "recent": 234408,
-  "prefilter": 15875,
-  "scored": 7146,
-  "selected": 2006
+  "harvest": 307491,
+  "recent": 235165,
+  "prefilter": 15916,
+  "scored": 7185,
+  "selected": 2021
  },
  "daily": [
   {
@@ -1315,6 +1315,14 @@
    "prefilter": 36,
    "scored": 35,
    "selected": 16
+  },
+  {
+   "date": "2027-01-01",
+   "harvest": 1084,
+   "recent": 757,
+   "prefilter": 41,
+   "scored": 39,
+   "selected": 15
   }
  ]
 }

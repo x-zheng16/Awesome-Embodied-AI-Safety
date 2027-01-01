@@ -1,5 +1,28 @@
 [
  {
+  "title": "Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching",
+  "url": "https://arxiv.org/abs/2612.47505",
+  "authors": "Matthew H. Taylor, Hongzhan Yu, Sicun Gao",
+  "venue": "arXiv 2612.47505",
+  "year": "2026",
+  "layer": "Action and Interaction",
+  "subcat": "Robot Control",
+  "arxiv_id": "2612.47505",
+  "abstract": "Vision-language-action (VLA) policies often remain effective under visual disturbances such as changes in lighting, but it is not well understood why their behavior is insensitive to some perturbations and highly sensitive to others. As a first step toward understanding this robustness, we study a more local question: given a fixed observation and a perturbation to its visual conditioning, how much can the distribution of executed action chunks change? We formulate this question probabilistically and derive a local bound on the shift of the action distribution under small perturbations. The bound depends on the magnitude and direction of the input perturbation together with the sensitivity of the policy's flow to its conditioning variable, characterized through the Jacobian. This provides a way to relate perturbations in observation space to changes in the distribution of sampled actions without making assumptions about downstream task success. We empirically study this relationship in LIBERO using several classes of visual perturbations and compare the predicted sensitivity with the observed shifts in action distributions. Our results provide an initial framework for analyzing VLA robustness through the geometry of how conditioning perturbations propagate through the generative action policy.",
+  "keywords": [
+   "vision-language-action policies",
+   "flow matching",
+   "local visual perturbations",
+   "Jacobian sensitivity",
+   "action distribution robustness",
+   "LIBERO"
+  ],
+  "relevance": "Yes",
+  "why": "The paper derives and tests local bounds on how visual disturbances shift a robot policy’s action distribution, directly assessing control robustness without claiming to guarantee task safety.",
+  "citation_count": 0,
+  "screened_date": "2027-01-01"
+ },
+ {
   "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
   "url": "https://arxiv.org/abs/2612.46545",
   "authors": "Zhiyu Shen et al",
